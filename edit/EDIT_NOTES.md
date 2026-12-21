@@ -76,3 +76,42 @@ Jarak minimum antara kotak teks dan mask tubuh Surya (termasuk tangan yang blur 
 - Kartu "In this video": ≥ 99 px.
 
 File: `edit/hook_v2/` (`hook.py` renderer, `qa.py` cek jarak, `render_blocks.js`/`card.js` teks Poppins, `seg.py` segmentasi). Audio tidak berubah dari v1.
+
+---
+
+# v3 — Revisi editing (kecepatan 1.25×, cutting ulang, subtitle, layout split, musik)
+
+## Cutting & kecepatan
+- Seluruh video **1.25×** (video `setpts`, audio `atempo=1.25`, pitch tetap) + `adeclick` untuk bunyi klik.
+- EDL baru (`edit/v3/edl2.py`): jeda/diam dibuang (−34 dB, min 0.12 s, pad 0.06 s), lalu **25 potongan manual** untuk pengulangan, salah ucap, dan kalimat yang diulang. Selalu disimpan versi yang paling lengkap. Contoh: "the the", "is is", "let's look at the…" (diulang), "find out more… don't want to get cancelled" (diulang), "And the last two, the last two years", false start di bagian renovasi/Primary 1/City Square.
+- Bagian 7: kalimat "I mean, look at my name, right…" dibuang (aturan script: tidak membahas ras/etnis).
+- Hasil cut ditranskrip ulang (Whisper medium) dan dicek: tidak ada kalimat dobel yang tersisa.
+- Durasi: 10:45.7 konten + 3 s logo card + 10 s end screen.
+
+## Subtitle (gaya 033–036)
+- Poppins SemiBold 44 px, putih, shadow sama dengan referensi, 1 baris 3–7 kata, tengah bawah (baseline y≈1004).
+- Teks dikoreksi manual per baris (nama tempat: Farrer Park, Dorset Gardens, City Square, Skye at Holland, Dhoby Ghaut, Hong Wen, Kheng Leong; angka harga/tanah dicocokkan dengan slide). Filler (lah/la/eh/um) tidak ditulis.
+- **Hook:** Poppins ExtraBold 70 px kapital, kata kunci emas (#CE9F29), muncul pop per frasa 1–4 kata.
+- **Di panel split, section card, dan slide terang:** subtitle pindah ke tengah panel kiri (x≈395), warna navy #1B263A tanpa shadow (terbaca di panel terang), maks 27 karakter per baris.
+- Catatan: di 033–036 subtitle ada di tengah bawah, di atas kaos Surya. Ini diikuti untuk bagian talking head (sesuai permintaan "match 033–036"). Kalau mau dipindah, opsi lain: kotak/teks di sisi kiri bawah.
+
+## Layout
+- **Split poin penting (27 panel):** panel terang kiri 0–790 px (gradien #F7F8FA→#ECF0F3, garis emas kanan, 3 garis diagonal emas), kolom konten x 100–690. Surya digeser ke kanan + zoom 1.04×. Elemen muncul sinkron ucapan (eyebrow emas, judul navy dengan kata emas, kartu bernomor, angka besar emas, catatan).
+- **Tangan tidak pernah tertutup:** kalau Surya bergestur lebar ke arah panel, tangannya (mask segmentasi) digambar di depan panel ("pop-out"), jadi panel tidak menutupi tangan.
+- **Section card** 3 objection: pill hitam emas + headline 88 px (gaya STYLE_GUIDE).
+- **Slide full-screen + lingkaran:** lingkaran Ø582 sekarang mengikuti kepala Surya (tracking dari segmentasi), crop 960×960 → kepala, badan atas, dan tangan terlihat seimbang.
+- **Zoom variasi:** di talking head bergantian 1.0 (push pelan ke 1.04) dan 1.12 di titik jump cut (min 6.5 s jarak).
+- **Hook:** pill "OBJECTION 01/03" kanan atas, slide City Square dengan garis bawah emas saat diucapkan, kartu "IN THIS VIDEO / 3 OBJECTIONS".
+
+## Transisi hook → logo → konten
+- Keluar hook: push 1→1.12 + blur 0.4 s, crossfade ke frame pertama logo card.
+- **Logo card JxS 3 s dengan SFX logo aslinya**, bicara dijeda.
+- Masuk konten: blur-dissolve 0.32 s.
+
+## Audio
+- Suara dinormalisasi −16 LUFS; **musik latar lofi (CC0) sepanjang video di −30 LUFS**, turun −8 dB di bawah logo sting dan −6 dB di end card, fade in 0.6 s / fade out 4 s.
+- SFX jarang (±1 per 30–60 s): Whoosh 2 untuk slide hook & section card, Whoosh untuk slide penuh, Click untuk panel, Ka-ching di 2 titik harga. Tidak ditumpuk di atas sting.
+- Master: limiter, target −16 LUFS, true peak ≤ −1 dBFS.
+
+## File
+`edit/v3/`: `edl2.py`, `base2.py`, `tl3.py`, `panels_spec.py`, `panels_render.js`, `pills.js`, `caps.py`, `caps_fix.py`, `caps_build.py`, `audio3.py`, `render3.py`, `qa3.py`–`qa7.py`.

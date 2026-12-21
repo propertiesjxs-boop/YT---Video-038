@@ -1,0 +1,51 @@
+{
+ "zoom": [
+  [
+   4.78,
+   7.3,
+   1.12
+  ],
+  [
+   12.67,
+   16.0,
+   1.12
+  ],
+  [
+   18.14,
+   22.2,
+   1.06
+  ]
+ ],
+ "pills": [
+  [
+   4.78,
+   7.2,
+   "/home/user/work/v3/png/pill01.png"
+  ],
+  [
+   12.67,
+   15.95,
+   "/home/user/work/v3/png/pill03.png"
+  ]
+ ],
+ "card": [
+  25.78,
+  27.95,
+  [
+   [
+    26.15,
+    "/home/user/work/v3/png/card_row0.png"
+   ],
+   [
+    26.5,
+    "/home/user/work/v3/png/card_row1.png"
+   ],
+   [
+    26.85,
+    "/home/user/work/v3/png/card_row2.png"
+   ]
+  ]
+ ],
+ "card_body": "/home/user/work/v3/png/card_body.png",
+ "citysq_said": 9.95
+}

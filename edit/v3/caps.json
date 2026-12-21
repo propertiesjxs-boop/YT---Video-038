@@ -1,0 +1,18525 @@
+[
+{
+"s": 0.0,
+"e": 0.524,
+"words": [
+[
+"If",
+false
+],
+[
+"you're",
+false
+],
+[
+"looking",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 0.544,
+"e": 1.34,
+"words": [
+[
+"at",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 1.36,
+"e": 2.268,
+"words": [
+[
+"at",
+false
+],
+[
+"Farrer",
+true
+],
+[
+"Park",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 2.288,
+"e": 2.732,
+"words": [
+[
+"you",
+false
+],
+[
+"probably",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 2.752,
+"e": 3.548,
+"words": [
+[
+"have",
+false
+],
+[
+"3",
+true
+],
+[
+"objections",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 3.568,
+"e": 4.14,
+"words": [
+[
+"in",
+false
+],
+[
+"your",
+false
+],
+[
+"mind",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 4.16,
+"e": 4.764,
+"words": [
+[
+"right",
+false
+],
+[
+"now",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 4.784,
+"e": 5.228,
+"words": [
+[
+"Number",
+false
+],
+[
+"1",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 5.248,
+"e": 6.106,
+"words": [
+[
+"so",
+false
+],
+[
+"expensive",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 6.176,
+"e": 6.62,
+"words": [
+[
+"who's",
+false
+],
+[
+"gonna",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 6.64,
+"e": 7.356,
+"words": [
+[
+"from",
+false
+],
+[
+"me",
+false
+],
+[
+"next",
+false
+],
+[
+"time",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 7.376,
+"e": 7.9,
+"words": [
+[
+"Number",
+false
+],
+[
+"2",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 7.92,
+"e": 8.3,
+"words": [
+[
+"I",
+false
+],
+[
+"really",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 8.32,
+"e": 9.02,
+"words": [
+[
+"like",
+false
+],
+[
+"the",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 9.04,
+"e": 9.932,
+"words": [
+[
+"but",
+false
+],
+[
+"I",
+false
+],
+[
+"can",
+false
+],
+[
+"just",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 9.952,
+"e": 10.492,
+"words": [
+[
+"City",
+true
+],
+[
+"Square",
+true
+],
+[
+"Residences",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 10.512,
+"e": 10.94,
+"words": [
+[
+"what",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 10.96,
+"e": 11.9,
+"words": [
+[
+"Freehold",
+true
+],
+[
+"next",
+false
+],
+[
+"to",
+false
+],
+[
+"MRT",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 11.92,
+"e": 12.652,
+"words": [
+[
+"bigger",
+true
+],
+[
+"cheaper",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 12.672,
+"e": 13.26,
+"words": [
+[
+"Number",
+false
+],
+[
+"3",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 13.28,
+"e": 13.882,
+"words": [
+[
+"Farrer",
+true
+],
+[
+"Park",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 13.968,
+"e": 14.396,
+"words": [
+[
+"the",
+false
+],
+[
+"crowd",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 14.416,
+"e": 14.924,
+"words": [
+[
+"here",
+false
+],
+[
+"a",
+false
+],
+[
+"bit\u2026",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 14.944,
+"e": 15.564,
+"words": [
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"know",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 15.584,
+"e": 16.044,
+"words": [
+[
+"you",
+false
+],
+[
+"know",
+false
+],
+[
+"right",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 16.064,
+"e": 16.444,
+"words": [
+[
+"So",
+false
+],
+[
+"I've",
+false
+],
+[
+"heard",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 16.464,
+"e": 17.1,
+"words": [
+[
+"all",
+false
+],
+[
+"3",
+true
+],
+[
+"objections",
+true
+]
+],
+"style": "hook"
+},
+{
+"s": 17.12,
+"e": 17.962,
+"words": [
+[
+"from",
+false
+],
+[
+"my",
+false
+],
+[
+"clients",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 18.144,
+"e": 18.652,
+"words": [
+[
+"And",
+false
+],
+[
+"of",
+false
+],
+[
+"course",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 18.672,
+"e": 18.972,
+"words": [
+[
+"the",
+false
+],
+[
+"third",
+false
+],
+[
+"reason",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 18.992,
+"e": 19.324,
+"words": [
+[
+"I",
+false
+],
+[
+"can't",
+false
+],
+[
+"share",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 19.344,
+"e": 19.978,
+"words": [
+[
+"much",
+false
+],
+[
+"on",
+false
+],
+[
+"YouTube",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 20.016,
+"e": 20.89,
+"words": [
+[
+"but",
+false
+],
+[
+"long",
+false
+],
+[
+"story",
+false
+],
+[
+"short",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 20.976,
+"e": 21.276,
+"words": [
+[
+"I",
+false
+],
+[
+"don't",
+false
+],
+[
+"wanna",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 21.296,
+"e": 21.896,
+"words": [
+[
+"get",
+false
+],
+[
+"cancelled",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 22.016,
+"e": 22.22,
+"words": [
+[
+"right",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 22.24,
+"e": 22.908,
+"words": [
+[
+"In",
+false
+],
+[
+"fact",
+false
+],
+[
+"the",
+false
+],
+[
+"algorithm",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 22.928,
+"e": 23.532,
+"words": [
+[
+"might",
+false
+],
+[
+"even",
+false
+],
+[
+"ban",
+false
+],
+[
+"me",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 23.552,
+"e": 23.852,
+"words": [
+[
+"so",
+false
+],
+[
+"I",
+false
+],
+[
+"won't",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 23.872,
+"e": 24.252,
+"words": [
+[
+"share",
+false
+],
+[
+"too",
+false
+],
+[
+"much",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 24.272,
+"e": 24.588,
+"words": [
+[
+"on",
+false
+],
+[
+"that",
+false
+],
+[
+"one",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 24.608,
+"e": 25.228,
+"words": [
+[
+"But",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"know",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 25.248,
+"e": 25.756,
+"words": [
+[
+"you",
+false
+],
+[
+"know",
+false
+],
+[
+"Right",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 25.776,
+"e": 26.268,
+"words": [
+[
+"so",
+false
+],
+[
+"in",
+false
+],
+[
+"this",
+false
+],
+[
+"video",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 26.288,
+"e": 26.924,
+"words": [
+[
+"I'm",
+false
+],
+[
+"gonna",
+false
+],
+[
+"go",
+false
+],
+[
+"through",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 26.944,
+"e": 27.82,
+"words": [
+[
+"all",
+false
+],
+[
+"3",
+true
+],
+[
+"concerns",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 27.84,
+"e": 27.868,
+"words": [
+[
+"honestly",
+false
+]
+],
+"style": "hook"
+},
+{
+"s": 31.288,
+"e": 32.004,
+"words": [
+[
+"This",
+false
+],
+[
+"video",
+false
+],
+[
+"is",
+false
+],
+[
+"for",
+false
+],
+[
+"you",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 32.024,
+"e": 32.9,
+"words": [
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"like",
+false
+],
+[
+"brand",
+false
+],
+[
+"new",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 32.92,
+"e": 33.86,
+"words": [
+[
+"near",
+false
+],
+[
+"MRT,",
+false
+],
+[
+"near",
+false
+],
+[
+"good",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 33.88,
+"e": 34.884,
+"words": [
+[
+"primary",
+false
+],
+[
+"schools,",
+false
+],
+[
+"and",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 34.904,
+"e": 35.7,
+"words": [
+[
+"like",
+false
+],
+[
+"city",
+false
+],
+[
+"fringe",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 35.72,
+"e": 36.596,
+"words": [
+[
+"not",
+false
+],
+[
+"too",
+false
+],
+[
+"near",
+false
+],
+[
+"the",
+false
+],
+[
+"city",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 36.616,
+"e": 37.076,
+"words": [
+[
+"where",
+false
+],
+[
+"you",
+false
+],
+[
+"work",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 37.096,
+"e": 38.26,
+"words": [
+[
+"but",
+false
+],
+[
+"also",
+false
+],
+[
+"not",
+false
+],
+[
+"too",
+false
+],
+[
+"far",
+false
+],
+[
+"off.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 38.28,
+"e": 39.204,
+"words": [
+[
+"Developers",
+false
+],
+[
+"are",
+false
+],
+[
+"UOL",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 39.224,
+"e": 40.276,
+"words": [
+[
+"SingLand,",
+false
+],
+[
+"Kheng",
+false
+],
+[
+"Leong.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 40.296,
+"e": 41.268,
+"words": [
+[
+"So",
+false
+],
+[
+"it's",
+false
+],
+[
+"a",
+false
+],
+[
+"similar",
+false
+],
+[
+"team",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 41.288,
+"e": 42.292,
+"words": [
+[
+"behind",
+false
+],
+[
+"Skye",
+false
+],
+[
+"at",
+false
+],
+[
+"Holland",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 42.312,
+"e": 43.138,
+"words": [
+[
+"and",
+false
+],
+[
+"also",
+false
+],
+[
+"Thomson",
+false
+],
+[
+"Reserve.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 43.208,
+"e": 44.036,
+"words": [
+[
+"Right,",
+false
+],
+[
+"so",
+false
+],
+[
+"pricing-wise",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 44.056,
+"e": 44.996,
+"words": [
+[
+"they'll",
+false
+],
+[
+"be",
+false
+],
+[
+"priced",
+false
+],
+[
+"quite",
+false
+],
+[
+"well",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 45.016,
+"e": 45.593,
+"words": [
+[
+"I",
+false
+],
+[
+"presume,",
+false
+],
+[
+"because",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 45.613,
+"e": 46.271,
+"words": [
+[
+"Skye",
+false
+],
+[
+"at",
+false
+],
+[
+"Holland",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 46.291,
+"e": 47.3,
+"words": [
+[
+"day",
+false
+],
+[
+"one",
+false
+],
+[
+"99%",
+false
+],
+[
+"sold",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 47.32,
+"e": 48.516,
+"words": [
+[
+"Thomson",
+false
+],
+[
+"Reserve",
+false
+],
+[
+"90%",
+false
+],
+[
+"sold.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 48.536,
+"e": 49.364,
+"words": [
+[
+"So",
+false
+],
+[
+"this",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 49.384,
+"e": 51.044,
+"words": [
+[
+"425",
+false
+],
+[
+"units,",
+false
+],
+[
+"2",
+false
+],
+[
+"towers",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 51.064,
+"e": 52.164,
+"words": [
+[
+"28",
+false
+],
+[
+"storeys,",
+false
+],
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"quite",
+false
+],
+[
+"high",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 52.184,
+"e": 52.884,
+"words": [
+[
+"and",
+false
+],
+[
+"about",
+false
+],
+[
+"3",
+false
+],
+[
+"minutes'",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 52.904,
+"e": 53.764,
+"words": [
+[
+"walk",
+false
+],
+[
+"to",
+false
+],
+[
+"Farrer",
+false
+],
+[
+"Park",
+false
+],
+[
+"MRT",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 53.784,
+"e": 54.756,
+"words": [
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"2",
+false
+],
+[
+"stops",
+false
+],
+[
+"to",
+false
+],
+[
+"Dhoby",
+false
+],
+[
+"Ghaut.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 54.776,
+"e": 55.332,
+"words": [
+[
+"Within",
+false
+],
+[
+"1",
+false
+],
+[
+"km",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 55.352,
+"e": 56.372,
+"words": [
+[
+"to",
+false
+],
+[
+"Hong",
+false
+],
+[
+"Wen",
+false
+],
+[
+"and",
+false
+],
+[
+"SJI",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 56.392,
+"e": 57.396,
+"words": [
+[
+"and",
+false
+],
+[
+"within",
+false
+],
+[
+"2",
+false
+],
+[
+"km",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 57.416,
+"e": 59.028,
+"words": [
+[
+"to",
+false
+],
+[
+"ACS",
+false
+],
+[
+"Junior",
+false
+],
+[
+"and",
+false
+],
+[
+"St.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 59.048,
+"e": 59.556,
+"words": [
+[
+"Margaret's",
+false
+],
+[
+"Primary",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 59.576,
+"e": 60.5,
+"words": [
+[
+"which",
+false
+],
+[
+"are",
+false
+],
+[
+"both",
+false
+],
+[
+"affected",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 60.52,
+"e": 61.428,
+"words": [
+[
+"by",
+false
+],
+[
+"the",
+false
+],
+[
+"Primary",
+false
+],
+[
+"1",
+false
+],
+[
+"rules.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 61.448,
+"e": 62.276,
+"words": [
+[
+"I'll",
+false
+],
+[
+"explain",
+false
+],
+[
+"more",
+false
+],
+[
+"later.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 62.296,
+"e": 62.964,
+"words": [
+[
+"Preview",
+false
+],
+[
+"for",
+false
+],
+[
+"this",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 62.984,
+"e": 63.764,
+"words": [
+[
+"is",
+false
+],
+[
+"20th",
+false
+],
+[
+"February.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 63.784,
+"e": 65.492,
+"words": [
+[
+"TOP",
+false
+],
+[
+"is",
+false
+],
+[
+"Q2",
+false
+],
+[
+"2030",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 65.512,
+"e": 66.132,
+"words": [
+[
+"so",
+false
+],
+[
+"about",
+false
+],
+[
+"3",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 66.152,
+"e": 66.692,
+"words": [
+[
+"to",
+false
+],
+[
+"4",
+false
+],
+[
+"years",
+false
+],
+[
+"later.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 66.712,
+"e": 67.348,
+"words": [
+[
+"Official",
+false
+],
+[
+"prices",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 67.368,
+"e": 67.844,
+"words": [
+[
+"are",
+false
+],
+[
+"not",
+false
+],
+[
+"out",
+false
+],
+[
+"yet",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 67.864,
+"e": 68.324,
+"words": [
+[
+"but",
+false
+],
+[
+"my",
+false
+],
+[
+"estimate",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 68.344,
+"e": 69.036,
+"words": [
+[
+"is",
+false
+],
+[
+"about",
+false
+],
+[
+"$2,600",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 69.056,
+"e": 69.892,
+"words": [
+[
+"to",
+false
+],
+[
+"$3,100",
+false
+],
+[
+"PSF",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 69.912,
+"e": 70.804,
+"words": [
+[
+"average",
+false
+],
+[
+"about",
+false
+],
+[
+"$2,800",
+false
+],
+[
+"PSF.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 70.824,
+"e": 71.252,
+"words": [
+[
+"I'll",
+false
+],
+[
+"show",
+false
+],
+[
+"you",
+false
+],
+[
+"the",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 71.272,
+"e": 71.78,
+"words": [
+[
+"price",
+false
+],
+[
+"matrix",
+false
+],
+[
+"later.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 71.8,
+"e": 72.564,
+"words": [
+[
+"But",
+false
+],
+[
+"before",
+false
+],
+[
+"I",
+false
+],
+[
+"go",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 72.584,
+"e": 73.42,
+"words": [
+[
+"into",
+false
+],
+[
+"more",
+false
+],
+[
+"details",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 73.44,
+"e": 74.116,
+"words": [
+[
+"I've",
+false
+],
+[
+"also",
+false
+],
+[
+"prepared",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 74.136,
+"e": 75.428,
+"words": [
+[
+"an",
+false
+],
+[
+"e-book",
+false
+],
+[
+"on",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 75.448,
+"e": 75.988,
+"words": [
+[
+"which",
+false
+],
+[
+"contains",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 76.008,
+"e": 76.82,
+"words": [
+[
+"the",
+false
+],
+[
+"project",
+false
+],
+[
+"facts",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 76.84,
+"e": 78.1,
+"words": [
+[
+"MRT,",
+false
+],
+[
+"map,",
+false
+],
+[
+"schools",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 78.12,
+"e": 78.404,
+"words": [
+[
+"land",
+false
+],
+[
+"price,",
+false
+],
+[
+"everything",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 78.424,
+"e": 78.9,
+"words": [
+[
+"from",
+false
+],
+[
+"the",
+false
+],
+[
+"developer",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 78.92,
+"e": 79.668,
+"words": [
+[
+"directly",
+false
+],
+[
+"because",
+false
+],
+[
+"I'm",
+false
+],
+[
+"part",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 79.688,
+"e": 80.724,
+"words": [
+[
+"of",
+false
+],
+[
+"the",
+false
+],
+[
+"project",
+false
+],
+[
+"specialist",
+false
+],
+[
+"team.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 80.744,
+"e": 81.188,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"want",
+false
+],
+[
+"it",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 81.208,
+"e": 82.068,
+"words": [
+[
+"go",
+false
+],
+[
+"to",
+false
+],
+[
+"my",
+false
+],
+[
+"pinned",
+false
+],
+[
+"comment",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 82.088,
+"e": 82.564,
+"words": [
+[
+"WhatsApp",
+false
+],
+[
+"me,",
+false
+],
+[
+"I'll",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 82.584,
+"e": 83.012,
+"words": [
+[
+"send",
+false
+],
+[
+"it",
+false
+],
+[
+"over",
+false
+],
+[
+"to",
+false
+],
+[
+"you.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 83.032,
+"e": 84.146,
+"words": [
+[
+"Or",
+false
+],
+[
+"if",
+false
+],
+[
+"you're",
+false
+],
+[
+"seriously",
+false
+],
+[
+"considering",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 84.536,
+"e": 85.044,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 85.064,
+"e": 85.572,
+"words": [
+[
+"happy",
+false
+],
+[
+"to",
+false
+],
+[
+"do",
+false
+],
+[
+"a",
+false
+],
+[
+"quick",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 85.592,
+"e": 86.132,
+"words": [
+[
+"Zoom",
+false
+],
+[
+"with",
+false
+],
+[
+"you",
+false
+],
+[
+"also.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 86.152,
+"e": 86.964,
+"words": [
+[
+"Now",
+false
+],
+[
+"let's",
+false
+],
+[
+"address",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 86.984,
+"e": 87.924,
+"words": [
+[
+"the",
+false
+],
+[
+"biggest",
+false
+],
+[
+"objection.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 87.944,
+"e": 88.868,
+"words": [
+[
+"People",
+false
+],
+[
+"think",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 88.888,
+"e": 90.164,
+"words": [
+[
+"is",
+false
+],
+[
+"too",
+false
+],
+[
+"expensive",
+false
+],
+[
+"and",
+false
+],
+[
+"don't",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 90.184,
+"e": 90.516,
+"words": [
+[
+"know",
+false
+],
+[
+"who",
+false
+],
+[
+"will",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 90.536,
+"e": 91.06,
+"words": [
+[
+"from",
+false
+],
+[
+"you",
+false
+],
+[
+"next",
+false
+],
+[
+"time.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 91.08,
+"e": 91.62,
+"words": [
+[
+"First",
+false
+],
+[
+"things",
+false
+],
+[
+"first",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 91.64,
+"e": 92.18,
+"words": [
+[
+"disclaimer:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 92.2,
+"e": 92.916,
+"words": [
+[
+"this",
+false
+],
+[
+"is",
+false
+],
+[
+"probably",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 92.936,
+"e": 94.036,
+"words": [
+[
+"one",
+false
+],
+[
+"of",
+false
+],
+[
+"my",
+false
+],
+[
+"top",
+false
+],
+[
+"3",
+false
+],
+[
+"new",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 94.056,
+"e": 95.508,
+"words": [
+[
+"launches",
+false
+],
+[
+"in",
+false
+],
+[
+"2027.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 95.528,
+"e": 96.658,
+"words": [
+[
+"So",
+false
+],
+[
+"I'm",
+false
+],
+[
+"very",
+false
+],
+[
+"biased.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 96.808,
+"e": 97.124,
+"words": [
+[
+"But",
+false
+],
+[
+"I'll",
+false
+],
+[
+"share",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 97.144,
+"e": 97.796,
+"words": [
+[
+"with",
+false
+],
+[
+"you",
+false
+],
+[
+"why",
+false
+],
+[
+"I",
+false
+],
+[
+"think",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 97.816,
+"e": 98.26,
+"words": [
+[
+"it's",
+false
+],
+[
+"my",
+false
+],
+[
+"top",
+false
+],
+[
+"3",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 98.28,
+"e": 98.948,
+"words": [
+[
+"in",
+false
+],
+[
+"terms",
+false
+],
+[
+"of",
+false
+],
+[
+"pricing.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 98.968,
+"e": 100.1,
+"words": [
+[
+"Number",
+false
+],
+[
+"1,",
+false
+],
+[
+"in",
+false
+],
+[
+"terms",
+false
+],
+[
+"of",
+false
+],
+[
+"exit",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 100.12,
+"e": 100.756,
+"words": [
+[
+"what",
+false
+],
+[
+"is",
+false
+],
+[
+"around",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 100.776,
+"e": 101.506,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 101.624,
+"e": 102.228,
+"words": [
+[
+"Actually,",
+false
+],
+[
+"one",
+false
+],
+[
+"MRT",
+false
+],
+[
+"stop",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 102.248,
+"e": 103.092,
+"words": [
+[
+"away",
+false
+],
+[
+"is",
+false
+],
+[
+"Boon",
+false
+],
+[
+"Keng.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 103.112,
+"e": 103.892,
+"words": [
+[
+"And",
+false
+],
+[
+"there's",
+false
+],
+[
+"this",
+false
+],
+[
+"HDB",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 103.912,
+"e": 104.996,
+"words": [
+[
+"project",
+false
+],
+[
+"called",
+false
+],
+[
+"City",
+false
+],
+[
+"View",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 105.016,
+"e": 105.588,
+"words": [
+[
+"at",
+false
+],
+[
+"Boon",
+false
+],
+[
+"Keng.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 105.608,
+"e": 106.644,
+"words": [
+[
+"In",
+false
+],
+[
+"October",
+false
+],
+[
+"2026",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 106.664,
+"e": 107.769,
+"words": [
+[
+"the",
+false
+],
+[
+"5-room",
+false
+],
+[
+"there",
+false
+],
+[
+"was",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 107.789,
+"e": 108.532,
+"words": [
+[
+"$1.6",
+false
+],
+[
+"million",
+false
+],
+[
+"already",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 108.552,
+"e": 109.38,
+"words": [
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"a",
+false
+],
+[
+"record",
+false
+],
+[
+"price",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 109.4,
+"e": 110.452,
+"words": [
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"entire",
+false
+],
+[
+"area.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 110.472,
+"e": 111.967,
+"words": [
+[
+"In",
+false
+],
+[
+"November,",
+false
+],
+[
+"another",
+false
+],
+[
+"5-room",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 111.987,
+"e": 112.852,
+"words": [
+[
+"flat",
+false
+],
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"same",
+false
+],
+[
+"estate",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 112.872,
+"e": 114.194,
+"words": [
+[
+"sold",
+false
+],
+[
+"at",
+false
+],
+[
+"$1.44",
+false
+],
+[
+"million.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 114.28,
+"e": 115.796,
+"words": [
+[
+"In",
+false
+],
+[
+"fact,",
+false
+],
+[
+"even",
+false
+],
+[
+"a",
+false
+],
+[
+"4-room",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 115.816,
+"e": 116.676,
+"words": [
+[
+"actually",
+false
+],
+[
+"sold",
+false
+],
+[
+"at",
+false
+],
+[
+"$1.21",
+false
+],
+[
+"million.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 116.696,
+"e": 117.54,
+"words": [
+[
+"But",
+false
+],
+[
+"of",
+false
+],
+[
+"course,",
+false
+],
+[
+"those",
+false
+],
+[
+"are",
+false
+],
+[
+"top",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 117.56,
+"e": 118.212,
+"words": [
+[
+"record",
+false
+],
+[
+"prices",
+false
+],
+[
+"now.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 118.232,
+"e": 119.172,
+"words": [
+[
+"So",
+false
+],
+[
+"let's",
+false
+],
+[
+"be",
+false
+],
+[
+"conservative.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 119.192,
+"e": 120.468,
+"words": [
+[
+"Let's",
+false
+],
+[
+"assume",
+false
+],
+[
+"the",
+false
+],
+[
+"4-room",
+false
+],
+[
+"may",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 120.488,
+"e": 121.396,
+"words": [
+[
+"sell",
+false
+],
+[
+"at",
+false
+],
+[
+"$1",
+false
+],
+[
+"million",
+false
+],
+[
+"only",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 121.416,
+"e": 122.266,
+"words": [
+[
+"and",
+false
+],
+[
+"the",
+false
+],
+[
+"5-room",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 122.286,
+"e": 123.156,
+"words": [
+[
+"at",
+false
+],
+[
+"$1.3",
+false
+],
+[
+"million",
+false
+],
+[
+"only.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 123.176,
+"e": 124.183,
+"words": [
+[
+"So",
+false
+],
+[
+"we",
+false
+],
+[
+"give",
+false
+],
+[
+"about",
+false
+],
+[
+"a",
+false
+],
+[
+"$200K",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 124.203,
+"e": 124.724,
+"words": [
+[
+"to",
+false
+],
+[
+"$300K",
+false
+],
+[
+"discount",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 124.744,
+"e": 125.156,
+"words": [
+[
+"which",
+false
+],
+[
+"I",
+false
+],
+[
+"think",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 125.176,
+"e": 125.524,
+"words": [
+[
+"is",
+false
+],
+[
+"quite",
+false
+],
+[
+"fair.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 125.544,
+"e": 126.5,
+"words": [
+[
+"So",
+false
+],
+[
+"for",
+false
+],
+[
+"these",
+false
+],
+[
+"people",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 126.52,
+"e": 126.98,
+"words": [
+[
+"where",
+false
+],
+[
+"do",
+false
+],
+[
+"they",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 127.0,
+"e": 127.748,
+"words": [
+[
+"upgrade",
+false
+],
+[
+"afterwards?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 127.768,
+"e": 128.852,
+"words": [
+[
+"From",
+false
+],
+[
+"what",
+false
+],
+[
+"we",
+false
+],
+[
+"see",
+false
+],
+[
+"with",
+false
+],
+[
+"our",
+false
+],
+[
+"clients",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 128.872,
+"e": 130.116,
+"words": [
+[
+"a",
+false
+],
+[
+"lot",
+false
+],
+[
+"of",
+false
+],
+[
+"the",
+false
+],
+[
+"HDB",
+false
+],
+[
+"upgraders",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 130.136,
+"e": 130.724,
+"words": [
+[
+"want",
+false
+],
+[
+"to",
+false
+],
+[
+"stay",
+false
+],
+[
+"nearby",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 130.744,
+"e": 131.3,
+"words": [
+[
+"because",
+false
+],
+[
+"they",
+false
+],
+[
+"want",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 131.32,
+"e": 131.844,
+"words": [
+[
+"the",
+false
+],
+[
+"familiarity.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 131.864,
+"e": 132.516,
+"words": [
+[
+"So",
+false
+],
+[
+"they",
+false
+],
+[
+"sell",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 132.536,
+"e": 133.812,
+"words": [
+[
+"their",
+false
+],
+[
+"HDB",
+false
+],
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 133.832,
+"e": 134.212,
+"words": [
+[
+"they",
+false
+],
+[
+"buy",
+false
+],
+[
+"back",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 134.232,
+"e": 134.772,
+"words": [
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"same",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 134.792,
+"e": 135.7,
+"words": [
+[
+"because",
+false
+],
+[
+"it's",
+false
+],
+[
+"the",
+false
+],
+[
+"same",
+false
+],
+[
+"MRT",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 135.72,
+"e": 136.228,
+"words": [
+[
+"same",
+false
+],
+[
+"primary",
+false
+],
+[
+"school",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 136.248,
+"e": 136.708,
+"words": [
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"very",
+false
+],
+[
+"important",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 136.728,
+"e": 137.204,
+"words": [
+[
+"for",
+false
+],
+[
+"parents.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 137.224,
+"e": 138.116,
+"words": [
+[
+"Same",
+false
+],
+[
+"familiarity",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 138.136,
+"e": 138.388,
+"words": [
+[
+"same",
+false
+],
+[
+"friends",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 138.408,
+"e": 139.308,
+"words": [
+[
+"everything.",
+false
+],
+[
+"Right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 139.328,
+"e": 140.052,
+"words": [
+[
+"These",
+false
+],
+[
+"HDB",
+false
+],
+[
+"owners",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 140.072,
+"e": 140.628,
+"words": [
+[
+"who",
+false
+],
+[
+"will",
+false
+],
+[
+"be",
+false
+],
+[
+"buying",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 140.648,
+"e": 141.442,
+"words": [
+[
+"from",
+false
+],
+[
+"you",
+false
+],
+[
+"next",
+false
+],
+[
+"time",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 141.496,
+"e": 142.18,
+"words": [
+[
+"are",
+false
+],
+[
+"sitting",
+false
+],
+[
+"on",
+false
+],
+[
+"very",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 142.2,
+"e": 143.028,
+"words": [
+[
+"good",
+false
+],
+[
+"profits",
+false
+],
+[
+"already.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 143.048,
+"e": 144.292,
+"words": [
+[
+"So",
+false
+],
+[
+"in",
+false
+],
+[
+"terms",
+false
+],
+[
+"of",
+false
+],
+[
+"the",
+false
+],
+[
+"HDB",
+false
+],
+[
+"upgraders",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 144.312,
+"e": 144.644,
+"words": [
+[
+"the",
+false
+],
+[
+"exit,",
+false
+],
+[
+"you",
+false
+],
+[
+"don't",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 144.664,
+"e": 145.22,
+"words": [
+[
+"have",
+false
+],
+[
+"to",
+false
+],
+[
+"worry",
+false
+],
+[
+"so",
+false
+],
+[
+"much.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 145.24,
+"e": 145.892,
+"words": [
+[
+"Number",
+false
+],
+[
+"2,",
+false
+],
+[
+"let's",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 145.912,
+"e": 146.58,
+"words": [
+[
+"compare",
+false
+],
+[
+"with",
+false
+],
+[
+"the",
+false
+],
+[
+"resale",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 146.6,
+"e": 147.364,
+"words": [
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"area,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 147.384,
+"e": 148.068,
+"words": [
+[
+"And",
+false
+],
+[
+"I",
+false
+],
+[
+"always",
+false
+],
+[
+"share",
+false
+],
+[
+"this:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 148.088,
+"e": 148.564,
+"words": [
+[
+"when",
+false
+],
+[
+"you",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 148.584,
+"e": 149.268,
+"words": [
+[
+"any",
+false
+],
+[
+"new",
+false
+],
+[
+"launch",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 149.288,
+"e": 149.588,
+"words": [
+[
+"you",
+false
+],
+[
+"must",
+false
+],
+[
+"look",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 149.608,
+"e": 150.228,
+"words": [
+[
+"at",
+false
+],
+[
+"the",
+false
+],
+[
+"resale.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 150.248,
+"e": 151.268,
+"words": [
+[
+"Resale",
+false
+],
+[
+"will",
+false
+],
+[
+"always",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 151.288,
+"e": 151.748,
+"words": [
+[
+"be",
+false
+],
+[
+"cheaper.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 151.768,
+"e": 152.596,
+"words": [
+[
+"Same",
+false
+],
+[
+"as",
+false
+],
+[
+"how",
+false
+],
+[
+"iPhone",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 152.616,
+"e": 153.444,
+"words": [
+[
+"14",
+false
+],
+[
+"is",
+false
+],
+[
+"always",
+false
+],
+[
+"cheaper",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 153.464,
+"e": 154.26,
+"words": [
+[
+"than",
+false
+],
+[
+"iPhone",
+false
+],
+[
+"18.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 154.28,
+"e": 154.9,
+"words": [
+[
+"That's",
+false
+],
+[
+"very",
+false
+],
+[
+"normal.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 154.92,
+"e": 155.684,
+"words": [
+[
+"The",
+false
+],
+[
+"question",
+false
+],
+[
+"is",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 155.704,
+"e": 157.028,
+"words": [
+[
+"how",
+false
+],
+[
+"much",
+false
+],
+[
+"cheaper?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 157.048,
+"e": 158.052,
+"words": [
+[
+"If",
+false
+],
+[
+"today",
+false
+],
+[
+"iPhone",
+false
+],
+[
+"14",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 158.072,
+"e": 158.74,
+"words": [
+[
+"is",
+false
+],
+[
+"selling",
+false
+],
+[
+"at",
+false
+],
+[
+"the",
+false
+],
+[
+"same",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 158.76,
+"e": 159.604,
+"words": [
+[
+"price",
+false
+],
+[
+"as",
+false
+],
+[
+"iPhone",
+false
+],
+[
+"18",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 159.624,
+"e": 160.404,
+"words": [
+[
+"people",
+false
+],
+[
+"buy",
+false
+],
+[
+"iPhone",
+false
+],
+[
+"18.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 160.424,
+"e": 161.428,
+"words": [
+[
+"Common",
+false
+],
+[
+"sense,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 161.448,
+"e": 162.02,
+"words": [
+[
+"So",
+false
+],
+[
+"let's",
+false
+],
+[
+"compare",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 162.04,
+"e": 162.916,
+"words": [
+[
+"with",
+false
+],
+[
+"the",
+false
+],
+[
+"condo",
+false
+],
+[
+"that",
+false
+],
+[
+"got",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 162.936,
+"e": 164.052,
+"words": [
+[
+"TOP",
+false
+],
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"middle",
+false
+],
+[
+"of",
+false
+],
+[
+"2026",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 164.072,
+"e": 164.868,
+"words": [
+[
+"Piccadilly",
+false
+],
+[
+"Grand.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 164.888,
+"e": 165.954,
+"words": [
+[
+"Also",
+false
+],
+[
+"near",
+false
+],
+[
+"Farrer",
+false
+],
+[
+"Park",
+false
+],
+[
+"MRT",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 165.992,
+"e": 166.692,
+"words": [
+[
+"Also",
+false
+],
+[
+"400-plus",
+false
+],
+[
+"units",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 166.712,
+"e": 167.522,
+"words": [
+[
+"also",
+false
+],
+[
+"around",
+false
+],
+[
+"the",
+false
+],
+[
+"same",
+false
+],
+[
+"size.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 167.56,
+"e": 168.964,
+"words": [
+[
+"It",
+false
+],
+[
+"launched",
+false
+],
+[
+"in",
+false
+],
+[
+"May",
+false
+],
+[
+"2022.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 168.984,
+"e": 169.508,
+"words": [
+[
+"Right",
+false
+],
+[
+"now",
+false
+],
+[
+"it's",
+false
+],
+[
+"selling",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 169.528,
+"e": 171.156,
+"words": [
+[
+"at",
+false
+],
+[
+"about",
+false
+],
+[
+"$2,400",
+false
+],
+[
+"on",
+false
+],
+[
+"average.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 171.176,
+"e": 171.858,
+"words": [
+[
+"Even",
+false
+],
+[
+"at",
+false
+],
+[
+"the",
+false
+],
+[
+"highest",
+false
+],
+[
+"price",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 172.536,
+"e": 172.78,
+"words": [
+[
+"of",
+false
+],
+[
+"$2,016",
+false
+],
+[
+"PSF",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 172.8,
+"e": 173.177,
+"words": [
+[
+"all",
+false
+],
+[
+"the",
+false
+],
+[
+"resales",
+false
+],
+[
+"actually",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 173.197,
+"e": 174.212,
+"words": [
+[
+"made",
+false
+],
+[
+"a",
+false
+],
+[
+"profit",
+false
+],
+[
+"already,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 174.232,
+"e": 174.98,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens,",
+false
+],
+[
+"by",
+false
+],
+[
+"my",
+false
+],
+[
+"estimate",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 175.0,
+"e": 175.332,
+"words": [
+[
+"will",
+false
+],
+[
+"be",
+false
+],
+[
+"launching",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 175.352,
+"e": 176.724,
+"words": [
+[
+"at",
+false
+],
+[
+"about",
+false
+],
+[
+"$2,600",
+false
+],
+[
+"to",
+false
+],
+[
+"$3,100",
+false
+],
+[
+"PSF",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 176.744,
+"e": 177.78,
+"words": [
+[
+"on",
+false
+],
+[
+"average",
+false
+],
+[
+"$2,800.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 177.8,
+"e": 178.724,
+"words": [
+[
+"So",
+false
+],
+[
+"for",
+false
+],
+[
+"a",
+false
+],
+[
+"two",
+false
+],
+[
+"bedroom,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 178.744,
+"e": 179.972,
+"words": [
+[
+"667",
+false
+],
+[
+"sq",
+false
+],
+[
+"ft",
+false
+],
+[
+"is",
+false
+],
+[
+"about",
+false
+],
+[
+"$1.7",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 179.992,
+"e": 180.644,
+"words": [
+[
+"to",
+false
+],
+[
+"$2",
+false
+],
+[
+"million.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 180.664,
+"e": 181.314,
+"words": [
+[
+"Three",
+false
+],
+[
+"bedroom",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 181.48,
+"e": 182.548,
+"words": [
+[
+"936",
+false
+],
+[
+"sq",
+false
+],
+[
+"ft",
+false
+],
+[
+"is",
+false
+],
+[
+"about",
+false
+],
+[
+"$2.4",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 182.568,
+"e": 183.284,
+"words": [
+[
+"to",
+false
+],
+[
+"$2.9",
+false
+],
+[
+"million.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 183.304,
+"e": 184.736,
+"words": [
+[
+"4-bedroom",
+false
+],
+[
+"of",
+false
+],
+[
+"about",
+false
+],
+[
+"1,335",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 184.756,
+"e": 185.54,
+"words": [
+[
+"sq",
+false
+],
+[
+"ft",
+false
+],
+[
+"is",
+false
+],
+[
+"about",
+false
+],
+[
+"$3.4",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 185.56,
+"e": 186.66,
+"words": [
+[
+"to",
+false
+],
+[
+"$4.1",
+false
+],
+[
+"million",
+false
+],
+[
+"only.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 186.68,
+"e": 187.476,
+"words": [
+[
+"Now",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"compare",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 187.496,
+"e": 188.692,
+"words": [
+[
+"with",
+false
+],
+[
+"Piccadilly",
+false
+],
+[
+"Grand's",
+false
+],
+[
+"resale",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 188.712,
+"e": 190.004,
+"words": [
+[
+"about",
+false
+],
+[
+"$2,400",
+false
+],
+[
+"average,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 190.024,
+"e": 190.34,
+"words": [
+[
+"First",
+false
+],
+[
+"things",
+false
+],
+[
+"first",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 190.36,
+"e": 190.708,
+"words": [
+[
+"you",
+false
+],
+[
+"have",
+false
+],
+[
+"to",
+false
+],
+[
+"understand",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 190.728,
+"e": 191.284,
+"words": [
+[
+"that",
+false
+],
+[
+"Piccadilly",
+false
+],
+[
+"Grand",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 191.304,
+"e": 192.148,
+"words": [
+[
+"is",
+false
+],
+[
+"not",
+false
+],
+[
+"harmonised",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 192.168,
+"e": 193.092,
+"words": [
+[
+"so",
+false
+],
+[
+"its",
+false
+],
+[
+"square",
+false
+],
+[
+"feet",
+false
+],
+[
+"include",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 193.112,
+"e": 193.828,
+"words": [
+[
+"things",
+false
+],
+[
+"like",
+false
+],
+[
+"aircon",
+false
+],
+[
+"ledges.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 193.848,
+"e": 194.569,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"harmonise",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 194.589,
+"e": 195.522,
+"words": [
+[
+"it",
+false
+],
+[
+"at",
+false
+],
+[
+"about",
+false
+],
+[
+"7%",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 195.592,
+"e": 196.82,
+"words": [
+[
+"that's",
+false
+],
+[
+"about",
+false
+],
+[
+"$2,600",
+false
+],
+[
+"PSF",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 196.84,
+"e": 197.876,
+"words": [
+[
+"already",
+false
+],
+[
+"on",
+false
+],
+[
+"a",
+false
+],
+[
+"harmonised",
+false
+],
+[
+"basis.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 197.896,
+"e": 199.092,
+"words": [
+[
+"Then",
+false
+],
+[
+"there's",
+false
+],
+[
+"a",
+false
+],
+[
+"4-year",
+false
+],
+[
+"age",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 199.112,
+"e": 200.068,
+"words": [
+[
+"gap",
+false
+],
+[
+"between",
+false
+],
+[
+"Piccadilly",
+false
+],
+[
+"Grand",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 200.088,
+"e": 200.628,
+"words": [
+[
+"and",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 200.648,
+"e": 201.572,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"watch",
+false
+],
+[
+"my",
+false
+],
+[
+"videos",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 201.592,
+"e": 202.809,
+"words": [
+[
+"typically",
+false
+],
+[
+"we",
+false
+],
+[
+"add",
+false
+],
+[
+"about",
+false
+],
+[
+"$50",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 202.829,
+"e": 203.492,
+"words": [
+[
+"PSF",
+false
+],
+[
+"for",
+false
+],
+[
+"every",
+false
+],
+[
+"year.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 203.512,
+"e": 204.116,
+"words": [
+[
+"Basically,",
+false
+],
+[
+"we",
+false
+],
+[
+"look",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 204.136,
+"e": 205.556,
+"words": [
+[
+"at",
+false
+],
+[
+"data",
+false
+],
+[
+"across",
+false
+],
+[
+"Singapore",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 205.576,
+"e": 205.94,
+"words": [
+[
+"all",
+false
+],
+[
+"regions",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 205.96,
+"e": 206.788,
+"words": [
+[
+"for",
+false
+],
+[
+"the",
+false
+],
+[
+"past",
+false
+],
+[
+"15",
+false
+],
+[
+"years.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 206.808,
+"e": 207.804,
+"words": [
+[
+"Typically,",
+false
+],
+[
+"year",
+false
+],
+[
+"on",
+false
+],
+[
+"year",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 207.824,
+"e": 208.308,
+"words": [
+[
+"an",
+false
+],
+[
+"age",
+false
+],
+[
+"gap",
+false
+],
+[
+"of",
+false
+],
+[
+"$50",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 208.328,
+"e": 209.028,
+"words": [
+[
+"PSF",
+false
+],
+[
+"is",
+false
+],
+[
+"quite",
+false
+],
+[
+"healthy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 209.048,
+"e": 210.356,
+"words": [
+[
+"especially",
+false
+],
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"first",
+false
+],
+[
+"10",
+false
+],
+[
+"years.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 210.376,
+"e": 210.98,
+"words": [
+[
+"So",
+false
+],
+[
+"for",
+false
+],
+[
+"4",
+false
+],
+[
+"years",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 211.0,
+"e": 211.78,
+"words": [
+[
+"you",
+false
+],
+[
+"have",
+false
+],
+[
+"$200",
+false
+],
+[
+"PSF.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 211.8,
+"e": 212.676,
+"words": [
+[
+"That",
+false
+],
+[
+"brings",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 212.696,
+"e": 214.516,
+"words": [
+[
+"to",
+false
+],
+[
+"a",
+false
+],
+[
+"good",
+false
+],
+[
+"pricing",
+false
+],
+[
+"of",
+false
+],
+[
+"$2,800",
+false
+],
+[
+"PSF.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 214.536,
+"e": 215.108,
+"words": [
+[
+"So",
+false
+],
+[
+"that's",
+false
+],
+[
+"where",
+false
+],
+[
+"we",
+false
+],
+[
+"got",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 215.128,
+"e": 216.45,
+"words": [
+[
+"our",
+false
+],
+[
+"estimate",
+false
+],
+[
+"of",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 216.536,
+"e": 217.3,
+"words": [
+[
+"And",
+false
+],
+[
+"to",
+false
+],
+[
+"be",
+false
+],
+[
+"honest",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 217.32,
+"e": 218.068,
+"words": [
+[
+"if",
+false
+],
+[
+"it's",
+false
+],
+[
+"priced",
+false
+],
+[
+"around",
+false
+],
+[
+"there",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 218.088,
+"e": 219.138,
+"words": [
+[
+"it's",
+false
+],
+[
+"actually",
+false
+],
+[
+"quite",
+false
+],
+[
+"a",
+false
+],
+[
+"fair",
+false
+],
+[
+"one",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 219.32,
+"e": 220.244,
+"words": [
+[
+"especially",
+false
+],
+[
+"the",
+false
+],
+[
+"higher",
+false
+],
+[
+"floors.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 220.264,
+"e": 220.788,
+"words": [
+[
+"Because",
+false
+],
+[
+"a",
+false
+],
+[
+"Piccadilly",
+false
+],
+[
+"Grand",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 220.808,
+"e": 221.3,
+"words": [
+[
+"high",
+false
+],
+[
+"floor",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 221.32,
+"e": 221.695,
+"words": [
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"harmonise",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 221.715,
+"e": 222.898,
+"words": [
+[
+"is",
+false
+],
+[
+"about",
+false
+],
+[
+"$3,000",
+false
+],
+[
+"PSF",
+false
+],
+[
+"already.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 223.368,
+"e": 223.772,
+"words": [
+[
+"So",
+false
+],
+[
+"of",
+false
+],
+[
+"course",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 223.792,
+"e": 224.72,
+"words": [
+[
+"a",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+],
+[
+"high",
+false
+],
+[
+"floor",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 224.74,
+"e": 225.764,
+"words": [
+[
+"would",
+false
+],
+[
+"be",
+false
+],
+[
+"$3,000-plus",
+false
+],
+[
+"PSF.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 225.784,
+"e": 226.932,
+"words": [
+[
+"So",
+false
+],
+[
+"when",
+false
+],
+[
+"you",
+false
+],
+[
+"compare",
+false
+],
+[
+"to",
+false
+],
+[
+"resale",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 226.952,
+"e": 227.828,
+"words": [
+[
+"the",
+false
+],
+[
+"pricing",
+false
+],
+[
+"for",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 227.848,
+"e": 228.5,
+"words": [
+[
+"also",
+false
+],
+[
+"makes",
+false
+],
+[
+"sense.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 228.52,
+"e": 228.932,
+"words": [
+[
+"Number",
+false
+],
+[
+"3,",
+false
+],
+[
+"let's",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 228.952,
+"e": 229.604,
+"words": [
+[
+"look",
+false
+],
+[
+"at",
+false
+],
+[
+"land",
+false
+],
+[
+"price.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 229.624,
+"e": 231.412,
+"words": [
+[
+"Developer",
+false
+],
+[
+"paid",
+false
+],
+[
+"$1,338",
+false
+],
+[
+"PSF",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 231.432,
+"e": 232.628,
+"words": [
+[
+"for",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Road",
+false
+],
+[
+"in",
+false
+],
+[
+"2025",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 232.648,
+"e": 234.383,
+"words": [
+[
+"and",
+false
+],
+[
+"9",
+false
+],
+[
+"developers",
+false
+],
+[
+"bid",
+false
+],
+[
+"for",
+false
+],
+[
+"it.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 234.403,
+"e": 234.948,
+"words": [
+[
+"Tanah",
+false
+],
+[
+"Merah",
+false
+],
+[
+"alone",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 234.968,
+"e": 235.764,
+"words": [
+[
+"is",
+false
+],
+[
+"$1,330",
+false
+],
+[
+"already.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 235.784,
+"e": 236.9,
+"words": [
+[
+"In",
+false
+],
+[
+"my",
+false
+],
+[
+"previous",
+false
+],
+[
+"video",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 236.92,
+"e": 237.668,
+"words": [
+[
+"I",
+false
+],
+[
+"shared",
+false
+],
+[
+"about",
+false
+],
+[
+"Tanah",
+false
+],
+[
+"Merah.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 237.688,
+"e": 238.164,
+"words": [
+[
+"I",
+false
+],
+[
+"don't",
+false
+],
+[
+"think",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 238.184,
+"e": 239.06,
+"words": [
+[
+"it's",
+false
+],
+[
+"a",
+false
+],
+[
+"top-tier",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 239.08,
+"e": 239.972,
+"words": [
+[
+"to",
+false
+],
+[
+"be",
+false
+],
+[
+"very",
+false
+],
+[
+"honest",
+false
+],
+[
+"with",
+false
+],
+[
+"you",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 239.992,
+"e": 240.415,
+"words": [
+[
+"because",
+false
+],
+[
+"pricing-wise",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 240.435,
+"e": 241.06,
+"words": [
+[
+"it's",
+false
+],
+[
+"very",
+false
+],
+[
+"expensive",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 241.08,
+"e": 242.036,
+"words": [
+[
+"in",
+false
+],
+[
+"an",
+false
+],
+[
+"area",
+false
+],
+[
+"where",
+false
+],
+[
+"I",
+false
+],
+[
+"personally",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 242.056,
+"e": 242.66,
+"words": [
+[
+"don't",
+false
+],
+[
+"want",
+false
+],
+[
+"to",
+false
+],
+[
+"stay.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 242.68,
+"e": 243.332,
+"words": [
+[
+"But",
+false
+],
+[
+"a",
+false
+],
+[
+"lot",
+false
+],
+[
+"of",
+false
+],
+[
+"East-side",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 243.352,
+"e": 244.244,
+"words": [
+[
+"owners",
+false
+],
+[
+"are",
+false
+],
+[
+"considering",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 244.264,
+"e": 244.996,
+"words": [
+[
+"that",
+false
+],
+[
+"area",
+false
+],
+[
+"seriously.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 245.016,
+"e": 246.18,
+"words": [
+[
+"But",
+false
+],
+[
+"if",
+false
+],
+[
+"today",
+false
+],
+[
+"you",
+false
+],
+[
+"compare",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 246.2,
+"e": 246.772,
+"words": [
+[
+"new",
+false
+],
+[
+"launch",
+false
+],
+[
+"to",
+false
+],
+[
+"new",
+false
+],
+[
+"launch",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 246.792,
+"e": 248.308,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+],
+[
+"will",
+false
+],
+[
+"confirm",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 248.328,
+"e": 248.74,
+"words": [
+[
+"beat",
+false
+],
+[
+"Tanah",
+false
+],
+[
+"Merah.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 248.76,
+"e": 250.034,
+"words": [
+[
+"Who",
+false
+],
+[
+"wants",
+false
+],
+[
+"to",
+false
+],
+[
+"stay",
+false
+],
+[
+"in",
+false
+],
+[
+"Tanah",
+false
+],
+[
+"Merah?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 250.328,
+"e": 251.092,
+"words": [
+[
+"Of",
+false
+],
+[
+"course,",
+false
+],
+[
+"there",
+false
+],
+[
+"are",
+false
+],
+[
+"other",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 251.112,
+"e": 251.828,
+"words": [
+[
+"concerns",
+false
+],
+[
+"we",
+false
+],
+[
+"can",
+false
+],
+[
+"go",
+false
+],
+[
+"through.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 251.848,
+"e": 252.452,
+"words": [
+[
+"Then",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"compare",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 252.472,
+"e": 252.996,
+"words": [
+[
+"other",
+false
+],
+[
+"land",
+false
+],
+[
+"plots",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 253.016,
+"e": 254.068,
+"words": [
+[
+"like",
+false
+],
+[
+"the",
+false
+],
+[
+"Bedok",
+false
+],
+[
+"MRT",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 254.088,
+"e": 255.106,
+"words": [
+[
+"New",
+false
+],
+[
+"Upper",
+false
+],
+[
+"Changi",
+false
+],
+[
+"Road",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 255.604,
+"e": 256.818,
+"words": [
+[
+"$1,500-plus",
+false
+],
+[
+"PSF",
+false
+],
+[
+"already,",
+false
+],
+[
+"crazy.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 257.032,
+"e": 257.444,
+"words": [
+[
+"And",
+false
+],
+[
+"I",
+false
+],
+[
+"think",
+false
+],
+[
+"a",
+false
+],
+[
+"more",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 257.464,
+"e": 258.676,
+"words": [
+[
+"comparable",
+false
+],
+[
+"RCR",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 258.696,
+"e": 259.796,
+"words": [
+[
+"city",
+false
+],
+[
+"fringe,",
+false
+],
+[
+"is",
+false
+],
+[
+"Lorong",
+false
+],
+[
+"Puntong.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 259.816,
+"e": 261.017,
+"words": [
+[
+"That",
+false
+],
+[
+"one",
+false
+],
+[
+"is",
+false
+],
+[
+"like",
+false
+],
+[
+"city",
+false
+],
+[
+"fringe",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 261.037,
+"e": 261.637,
+"words": [
+[
+"near",
+false
+],
+[
+"MRT",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 261.992,
+"e": 262.452,
+"words": [
+[
+"and",
+false
+],
+[
+"everything.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 262.472,
+"e": 263.444,
+"words": [
+[
+"Of",
+false
+],
+[
+"course,",
+false
+],
+[
+"maybe",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 263.464,
+"e": 264.244,
+"words": [
+[
+"the",
+false
+],
+[
+"area",
+false
+],
+[
+"is",
+false
+],
+[
+"better",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 264.264,
+"e": 265.396,
+"words": [
+[
+"but",
+false
+],
+[
+"wow,",
+false
+],
+[
+"the",
+false
+],
+[
+"land",
+false
+],
+[
+"price",
+false
+],
+[
+"is",
+false
+],
+[
+"$1,600.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 265.416,
+"e": 266.034,
+"words": [
+[
+"Can",
+false
+],
+[
+"you",
+false
+],
+[
+"imagine?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 266.099,
+"e": 267.7,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+],
+[
+"is",
+false
+],
+[
+"$1,300.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 267.72,
+"e": 268.692,
+"words": [
+[
+"Land",
+false
+],
+[
+"price",
+false
+],
+[
+"$1,300",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 268.712,
+"e": 269.396,
+"words": [
+[
+"they",
+false
+],
+[
+"sell",
+false
+],
+[
+"at",
+false
+],
+[
+"$2,800.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 269.416,
+"e": 269.78,
+"words": [
+[
+"Lorong",
+false
+],
+[
+"Puntong's",
+false
+],
+[
+"land",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 269.8,
+"e": 271.076,
+"words": [
+[
+"price",
+false
+],
+[
+"is",
+false
+],
+[
+"$1,600,",
+false
+],
+[
+"and",
+false
+],
+[
+"they",
+false
+],
+[
+"sell",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 271.096,
+"e": 271.764,
+"words": [
+[
+"at",
+false
+],
+[
+"$3,000-plus",
+false
+],
+[
+"PSF.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 271.784,
+"e": 272.82,
+"words": [
+[
+"Wow,",
+false
+],
+[
+"I",
+false
+],
+[
+"think",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 272.84,
+"e": 273.572,
+"words": [
+[
+"it",
+false
+],
+[
+"doesn't",
+false
+],
+[
+"make",
+false
+],
+[
+"sense",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 273.592,
+"e": 274.388,
+"words": [
+[
+"but",
+false
+],
+[
+"that's",
+false
+],
+[
+"what's",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 274.408,
+"e": 275.028,
+"words": [
+[
+"happening",
+false
+],
+[
+"right",
+false
+],
+[
+"now.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 275.048,
+"e": 275.652,
+"words": [
+[
+"So",
+false
+],
+[
+"again,",
+false
+],
+[
+"I",
+false
+],
+[
+"always",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 275.672,
+"e": 276.18,
+"words": [
+[
+"tell",
+false
+],
+[
+"my",
+false
+],
+[
+"clients",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 276.2,
+"e": 276.884,
+"words": [
+[
+"you",
+false
+],
+[
+"buy",
+false
+],
+[
+"property",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 276.904,
+"e": 277.412,
+"words": [
+[
+"You",
+false
+],
+[
+"either",
+false
+],
+[
+"buy",
+false
+],
+[
+"cheap",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 277.432,
+"e": 278.036,
+"words": [
+[
+"or",
+false
+],
+[
+"you",
+false
+],
+[
+"buy",
+false
+],
+[
+"rare.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 278.056,
+"e": 279.268,
+"words": [
+[
+"In",
+false
+],
+[
+"this",
+false
+],
+[
+"case,",
+false
+],
+[
+"as",
+false
+],
+[
+"weird",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 279.288,
+"e": 280.036,
+"words": [
+[
+"and",
+false
+],
+[
+"as",
+false
+],
+[
+"illogical",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 280.056,
+"e": 280.772,
+"words": [
+[
+"as",
+false
+],
+[
+"it",
+false
+],
+[
+"sounds",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 280.792,
+"e": 281.284,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+],
+[
+"is",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 281.304,
+"e": 281.892,
+"words": [
+[
+"actually",
+false
+],
+[
+"quite",
+false
+],
+[
+"cheap.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 281.912,
+"e": 282.948,
+"words": [
+[
+"Then",
+false
+],
+[
+"it's",
+false
+],
+[
+"also",
+false
+],
+[
+"quite",
+false
+],
+[
+"rare.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 282.968,
+"e": 283.444,
+"words": [
+[
+"For",
+false
+],
+[
+"example,",
+false
+],
+[
+"find",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 283.464,
+"e": 283.972,
+"words": [
+[
+"me",
+false
+],
+[
+"another",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 283.992,
+"e": 284.724,
+"words": [
+[
+"that",
+false
+],
+[
+"is",
+false
+],
+[
+"near",
+false
+],
+[
+"MRT",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 284.744,
+"e": 285.268,
+"words": [
+[
+"city",
+false
+],
+[
+"fringe",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 285.288,
+"e": 285.908,
+"words": [
+[
+"near",
+false
+],
+[
+"top",
+false
+],
+[
+"schools",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 285.928,
+"e": 286.612,
+"words": [
+[
+"near",
+false
+],
+[
+"amenities",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 286.632,
+"e": 287.124,
+"words": [
+[
+"near",
+false
+],
+[
+"a",
+false
+],
+[
+"mall.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 287.144,
+"e": 287.82,
+"words": [
+[
+"Like",
+false
+],
+[
+"what",
+false
+],
+[
+"else?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 287.84,
+"e": 288.228,
+"words": [
+[
+"HDB",
+false
+],
+[
+"in",
+false
+],
+[
+"terms",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 288.248,
+"e": 289.2,
+"words": [
+[
+"of",
+false
+],
+[
+"exit",
+false
+],
+[
+"potential:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 289.22,
+"e": 290.128,
+"words": [
+[
+"HDB",
+false
+],
+[
+"upgraders",
+false
+],
+[
+"are",
+false
+],
+[
+"there",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 290.148,
+"e": 290.408,
+"words": [
+[
+"condo",
+false
+],
+[
+"upgraders",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 290.428,
+"e": 291.076,
+"words": [
+[
+"are",
+false
+],
+[
+"also",
+false
+],
+[
+"there.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 291.096,
+"e": 292.052,
+"words": [
+[
+"So",
+false
+],
+[
+"like",
+false
+],
+[
+"which",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 292.072,
+"e": 292.548,
+"words": [
+[
+"which",
+false
+],
+[
+"other",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 292.568,
+"e": 293.268,
+"words": [
+[
+"in",
+false
+],
+[
+"Singapore",
+false
+],
+[
+"has",
+false
+],
+[
+"this?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 293.288,
+"e": 293.938,
+"words": [
+[
+"And",
+false
+],
+[
+"not",
+false
+],
+[
+"many.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 293.96,
+"e": 294.068,
+"words": [
+[
+"Probably",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 294.088,
+"e": 294.548,
+"words": [
+[
+"only",
+false
+],
+[
+"Thomson",
+false
+],
+[
+"Reserve",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 294.568,
+"e": 294.9,
+"words": [
+[
+"I",
+false
+],
+[
+"think.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 294.92,
+"e": 295.508,
+"words": [
+[
+"And",
+false
+],
+[
+"that",
+false
+],
+[
+"one",
+false
+],
+[
+"is",
+false
+],
+[
+"quite",
+false
+],
+[
+"rare",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 295.528,
+"e": 295.828,
+"words": [
+[
+"really.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 295.848,
+"e": 296.596,
+"words": [
+[
+"So",
+false
+],
+[
+"take",
+false
+],
+[
+"note,",
+false
+],
+[
+"I",
+false
+],
+[
+"don't",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 296.616,
+"e": 297.108,
+"words": [
+[
+"know",
+false
+],
+[
+"how",
+false
+],
+[
+"the",
+false
+],
+[
+"developer",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 297.128,
+"e": 297.636,
+"words": [
+[
+"will",
+false
+],
+[
+"price",
+false
+],
+[
+"this",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 297.656,
+"e": 298.244,
+"words": [
+[
+"but",
+false
+],
+[
+"if",
+false
+],
+[
+"it",
+false
+],
+[
+"sticks",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 298.264,
+"e": 299.556,
+"words": [
+[
+"to",
+false
+],
+[
+"my",
+false
+],
+[
+"current",
+false
+],
+[
+"price",
+false
+],
+[
+"matrix",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 299.576,
+"e": 300.596,
+"words": [
+[
+"this",
+false
+],
+[
+"is",
+false
+],
+[
+"probably",
+false
+],
+[
+"my",
+false
+],
+[
+"top",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 300.616,
+"e": 302.002,
+"words": [
+[
+"3",
+false
+],
+[
+"new",
+false
+],
+[
+"launch",
+false
+],
+[
+"in",
+false
+],
+[
+"2027.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 302.2,
+"e": 302.676,
+"words": [
+[
+"And",
+false
+],
+[
+"one",
+false
+],
+[
+"more",
+false
+],
+[
+"thing:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 302.696,
+"e": 303.412,
+"words": [
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"have",
+false
+],
+[
+"kids",
+false
+],
+[
+"going",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 303.432,
+"e": 303.86,
+"words": [
+[
+"to",
+false
+],
+[
+"primary",
+false
+],
+[
+"school",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 303.88,
+"e": 304.468,
+"words": [
+[
+"don't",
+false
+],
+[
+"skip",
+false
+],
+[
+"this",
+false
+],
+[
+"part.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 304.488,
+"e": 305.396,
+"words": [
+[
+"If",
+false
+],
+[
+"you",
+false
+],
+[
+"don't,",
+false
+],
+[
+"skip",
+false
+],
+[
+"it.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 305.416,
+"e": 306.132,
+"words": [
+[
+"We",
+false
+],
+[
+"always",
+false
+],
+[
+"do",
+false
+],
+[
+"extra",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 306.152,
+"e": 306.852,
+"words": [
+[
+"research",
+false
+],
+[
+"on",
+false
+],
+[
+"whatever",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 306.872,
+"e": 307.956,
+"words": [
+[
+"policy",
+false
+],
+[
+"affects",
+false
+],
+[
+"property.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 307.976,
+"e": 309.428,
+"words": [
+[
+"So",
+false
+],
+[
+"from",
+false
+],
+[
+"the",
+false
+],
+[
+"2027",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 309.448,
+"e": 310.212,
+"words": [
+[
+"Primary",
+false
+],
+[
+"1",
+false
+],
+[
+"registration",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 310.232,
+"e": 311.316,
+"words": [
+[
+"MOE",
+false
+],
+[
+"recently",
+false
+],
+[
+"changed",
+false
+],
+[
+"the",
+false
+],
+[
+"rules",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 311.336,
+"e": 312.388,
+"words": [
+[
+"for",
+false
+],
+[
+"12",
+false
+],
+[
+"popular",
+false
+],
+[
+"schools.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 312.408,
+"e": 313.476,
+"words": [
+[
+"Two",
+false
+],
+[
+"of",
+false
+],
+[
+"them,",
+false
+],
+[
+"ACS",
+false
+],
+[
+"Junior",
+false
+],
+[
+"and",
+false
+],
+[
+"St.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 313.496,
+"e": 314.276,
+"words": [
+[
+"Margaret's,",
+false
+],
+[
+"actually",
+false
+],
+[
+"fall",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 314.296,
+"e": 315.012,
+"words": [
+[
+"within",
+false
+],
+[
+"this",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 315.032,
+"e": 315.906,
+"words": [
+[
+"for",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 315.928,
+"e": 317.154,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"read",
+false
+],
+[
+"up",
+false
+],
+[
+"more",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 317.432,
+"e": 318.18,
+"words": [
+[
+"In",
+false
+],
+[
+"summary",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 318.2,
+"e": 319.129,
+"words": [
+[
+"for",
+false
+],
+[
+"Phase",
+false
+],
+[
+"2C",
+false
+],
+[
+"now",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 319.149,
+"e": 319.316,
+"words": [
+[
+"there",
+false
+],
+[
+"are",
+false
+],
+[
+"going",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 319.336,
+"e": 319.94,
+"words": [
+[
+"to",
+false
+],
+[
+"be",
+false
+],
+[
+"more",
+false
+],
+[
+"slots",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 319.96,
+"e": 320.98,
+"words": [
+[
+"and",
+false
+],
+[
+"it'll",
+false
+],
+[
+"be",
+false
+],
+[
+"split",
+false
+],
+[
+"in",
+false
+],
+[
+"half.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 321.0,
+"e": 321.588,
+"words": [
+[
+"Half",
+false
+],
+[
+"is",
+false
+],
+[
+"for",
+false
+],
+[
+"kids",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 321.608,
+"e": 322.308,
+"words": [
+[
+"within",
+false
+],
+[
+"2",
+false
+],
+[
+"km",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 322.328,
+"e": 322.932,
+"words": [
+[
+"another",
+false
+],
+[
+"half",
+false
+],
+[
+"for",
+false
+],
+[
+"kids",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 322.952,
+"e": 323.7,
+"words": [
+[
+"beyond",
+false
+],
+[
+"2",
+false
+],
+[
+"km.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 323.72,
+"e": 324.132,
+"words": [
+[
+"So",
+false
+],
+[
+"now",
+false
+],
+[
+"there's",
+false
+],
+[
+"no",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 324.152,
+"e": 324.916,
+"words": [
+[
+"more",
+false
+],
+[
+"distance",
+false
+],
+[
+"priority",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 324.936,
+"e": 325.794,
+"words": [
+[
+"meaning",
+false
+],
+[
+"whether",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 326.488,
+"e": 327.804,
+"words": [
+[
+"you're",
+false
+],
+[
+"at",
+false
+],
+[
+"300",
+false
+],
+[
+"m",
+false
+],
+[
+"or",
+false
+],
+[
+"1.9",
+false
+],
+[
+"km",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 327.824,
+"e": 328.61,
+"words": [
+[
+"it's",
+false
+],
+[
+"the",
+false
+],
+[
+"same.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 328.696,
+"e": 329.204,
+"words": [
+[
+"And",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 329.224,
+"e": 331.033,
+"words": [
+[
+"is",
+false
+],
+[
+"about",
+false
+],
+[
+"1.3",
+false
+],
+[
+"to",
+false
+],
+[
+"1.5",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 331.053,
+"e": 332.164,
+"words": [
+[
+"km",
+false
+],
+[
+"to",
+false
+],
+[
+"both",
+false
+],
+[
+"schools",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 332.184,
+"e": 332.884,
+"words": [
+[
+"so",
+false
+],
+[
+"within",
+false
+],
+[
+"2",
+false
+],
+[
+"km.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 332.904,
+"e": 333.572,
+"words": [
+[
+"So",
+false
+],
+[
+"previously",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 333.592,
+"e": 334.592,
+"words": [
+[
+"only",
+false
+],
+[
+"schools",
+false
+],
+[
+"within",
+false
+],
+[
+"1",
+false
+],
+[
+"km",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 334.612,
+"e": 335.076,
+"words": [
+[
+"were",
+false
+],
+[
+"really",
+false
+],
+[
+"important",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 335.096,
+"e": 336.111,
+"words": [
+[
+"but",
+false
+],
+[
+"now",
+false
+],
+[
+"ACS",
+false
+],
+[
+"Junior",
+false
+],
+[
+"and",
+false
+],
+[
+"St.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 336.131,
+"e": 336.788,
+"words": [
+[
+"Margaret's",
+false
+],
+[
+"can",
+false
+],
+[
+"be",
+false
+],
+[
+"within",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 336.808,
+"e": 337.73,
+"words": [
+[
+"your",
+false
+],
+[
+"consideration",
+false
+],
+[
+"also.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 337.752,
+"e": 338.388,
+"words": [
+[
+"So",
+false
+],
+[
+"within",
+false
+],
+[
+"1",
+false
+],
+[
+"km",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 338.408,
+"e": 338.783,
+"words": [
+[
+"by",
+false
+],
+[
+"the",
+false
+],
+[
+"way,",
+false
+],
+[
+"there's",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 338.803,
+"e": 339.519,
+"words": [
+[
+"Hong",
+false
+],
+[
+"Wen",
+false
+],
+[
+"and",
+false
+],
+[
+"SJI",
+false
+],
+[
+"also.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 339.539,
+"e": 339.796,
+"words": [
+[
+"There",
+false
+],
+[
+"are",
+false
+],
+[
+"4",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 339.816,
+"e": 340.34,
+"words": [
+[
+"top",
+false
+],
+[
+"schools",
+false
+],
+[
+"here.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 340.36,
+"e": 340.884,
+"words": [
+[
+"But",
+false
+],
+[
+"take",
+false
+],
+[
+"note",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 340.904,
+"e": 341.652,
+"words": [
+[
+"because",
+false
+],
+[
+"it's",
+false
+],
+[
+"a",
+false
+],
+[
+"new",
+false
+],
+[
+"launch",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 341.672,
+"e": 342.946,
+"words": [
+[
+"completing",
+false
+],
+[
+"around",
+false
+],
+[
+"2030",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 343.192,
+"e": 343.828,
+"words": [
+[
+"this",
+false
+],
+[
+"fact",
+false
+],
+[
+"mostly",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 343.848,
+"e": 344.388,
+"words": [
+[
+"helps",
+false
+],
+[
+"if",
+false
+],
+[
+"your",
+false
+],
+[
+"kid",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 344.408,
+"e": 344.996,
+"words": [
+[
+"starts",
+false
+],
+[
+"primary",
+false
+],
+[
+"school",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 345.016,
+"e": 346.724,
+"words": [
+[
+"in",
+false
+],
+[
+"2029",
+false
+],
+[
+"or",
+false
+],
+[
+"later.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 346.744,
+"e": 347.332,
+"words": [
+[
+"And",
+false
+],
+[
+"again,",
+false
+],
+[
+"it's",
+false
+],
+[
+"still",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 347.352,
+"e": 347.844,
+"words": [
+[
+"just",
+false
+],
+[
+"a",
+false
+],
+[
+"ballot",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 347.864,
+"e": 348.644,
+"words": [
+[
+"primary",
+false
+],
+[
+"school-wise.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 348.664,
+"e": 348.884,
+"words": [
+[
+"You",
+false
+],
+[
+"have",
+false
+],
+[
+"to",
+false
+],
+[
+"ballot",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 348.904,
+"e": 349.412,
+"words": [
+[
+"for",
+false
+],
+[
+"primary",
+false
+],
+[
+"school",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 349.432,
+"e": 349.7,
+"words": [
+[
+"you",
+false
+],
+[
+"have",
+false
+],
+[
+"to",
+false
+],
+[
+"ballot",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 349.72,
+"e": 350.372,
+"words": [
+[
+"for",
+false
+],
+[
+"the",
+false
+],
+[
+"new",
+false
+],
+[
+"launch.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 350.392,
+"e": 351.124,
+"words": [
+[
+"So",
+false
+],
+[
+"it's",
+false
+],
+[
+"all",
+false
+],
+[
+"not",
+false
+],
+[
+"confirmed.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 351.144,
+"e": 351.764,
+"words": [
+[
+"So",
+false
+],
+[
+"take",
+false
+],
+[
+"note,",
+false
+],
+[
+"just",
+false
+],
+[
+"take",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 351.784,
+"e": 352.58,
+"words": [
+[
+"this",
+false
+],
+[
+"with",
+false
+],
+[
+"a",
+false
+],
+[
+"pinch",
+false
+],
+[
+"of",
+false
+],
+[
+"salt.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 352.6,
+"e": 353.092,
+"words": [
+[
+"But",
+false
+],
+[
+"why",
+false
+],
+[
+"am",
+false
+],
+[
+"I",
+false
+],
+[
+"sharing",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 353.112,
+"e": 353.604,
+"words": [
+[
+"this",
+false
+],
+[
+"with",
+false
+],
+[
+"you?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 353.624,
+"e": 354.164,
+"words": [
+[
+"Because",
+false
+],
+[
+"one",
+false
+],
+[
+"day",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 354.184,
+"e": 355.65,
+"words": [
+[
+"when",
+false
+],
+[
+"you",
+false
+],
+[
+"sell",
+false
+],
+[
+"this",
+false
+],
+[
+"unit",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 355.72,
+"e": 357.204,
+"words": [
+[
+"it",
+false
+],
+[
+"is",
+false
+],
+[
+"one",
+false
+],
+[
+"additional",
+false
+],
+[
+"reason",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 357.224,
+"e": 358.436,
+"words": [
+[
+"for",
+false
+],
+[
+"my",
+false
+],
+[
+"team",
+false
+],
+[
+"and",
+false
+],
+[
+"me",
+false
+],
+[
+"to",
+false
+],
+[
+"use",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 358.456,
+"e": 359.556,
+"words": [
+[
+"to",
+false
+],
+[
+"help",
+false
+],
+[
+"you",
+false
+],
+[
+"sell",
+false
+],
+[
+"to",
+false
+],
+[
+"families",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 359.576,
+"e": 360.212,
+"words": [
+[
+"looking",
+false
+],
+[
+"at",
+false
+],
+[
+"this",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 360.232,
+"e": 360.9,
+"words": [
+[
+"because",
+false
+],
+[
+"the",
+false
+],
+[
+"schools",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 360.92,
+"e": 361.812,
+"words": [
+[
+"can",
+false
+],
+[
+"be",
+false
+],
+[
+"very",
+false
+],
+[
+"important",
+false
+],
+[
+"also.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 361.832,
+"e": 362.836,
+"words": [
+[
+"If",
+false
+],
+[
+"this",
+false
+],
+[
+"is",
+false
+],
+[
+"useful",
+false
+],
+[
+"so",
+false
+],
+[
+"far",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 362.856,
+"e": 363.908,
+"words": [
+[
+"please",
+false
+],
+[
+"subscribe",
+false
+],
+[
+"because",
+false
+],
+[
+"every",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 363.928,
+"e": 364.724,
+"words": [
+[
+"single",
+false
+],
+[
+"week",
+false
+],
+[
+"I",
+false
+],
+[
+"try",
+false
+],
+[
+"to",
+false
+],
+[
+"break",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 364.744,
+"e": 365.732,
+"words": [
+[
+"down",
+false
+],
+[
+"new",
+false
+],
+[
+"launches",
+false
+],
+[
+"like",
+false
+],
+[
+"this.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 365.752,
+"e": 366.724,
+"words": [
+[
+"Now,",
+false
+],
+[
+"I",
+false
+],
+[
+"personally",
+false
+],
+[
+"serve",
+false
+],
+[
+"a",
+false
+],
+[
+"lot",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 366.744,
+"e": 367.492,
+"words": [
+[
+"of",
+false
+],
+[
+"clients",
+false
+],
+[
+"in",
+false
+],
+[
+"this",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 367.512,
+"e": 368.722,
+"words": [
+[
+"like",
+false
+],
+[
+"Kerrisdale,",
+false
+],
+[
+"Sturdee.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 369.016,
+"e": 370.29,
+"words": [
+[
+"A",
+false
+],
+[
+"lot",
+false
+],
+[
+"of",
+false
+],
+[
+"my",
+false
+],
+[
+"clients",
+false
+],
+[
+"ask",
+false
+],
+[
+"me",
+false
+],
+[
+"this:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 370.584,
+"e": 371.572,
+"words": [
+[
+"\"I",
+false
+],
+[
+"really",
+false
+],
+[
+"like",
+false
+],
+[
+"this",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 371.592,
+"e": 372.452,
+"words": [
+[
+"but",
+false
+],
+[
+"why",
+false
+],
+[
+"not",
+false
+],
+[
+"just",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 372.472,
+"e": 373.268,
+"words": [
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"Residences?\"",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 373.288,
+"e": 374.036,
+"words": [
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"is",
+false
+],
+[
+"freehold",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 374.056,
+"e": 375.282,
+"words": [
+[
+"next",
+false
+],
+[
+"to",
+false
+],
+[
+"MRT,",
+false
+],
+[
+"near",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 375.624,
+"e": 376.42,
+"words": [
+[
+"school,",
+false
+],
+[
+"bigger",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 376.44,
+"e": 377.124,
+"words": [
+[
+"cheaper",
+false
+],
+[
+"PSF.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 377.144,
+"e": 378.148,
+"words": [
+[
+"And",
+false
+],
+[
+"generally,",
+false
+],
+[
+"for",
+false
+],
+[
+"an",
+false
+],
+[
+"older",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 378.168,
+"e": 378.628,
+"words": [
+[
+"resale",
+false
+],
+[
+"property",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 378.648,
+"e": 379.316,
+"words": [
+[
+"it's",
+false
+],
+[
+"quite",
+false
+],
+[
+"well",
+false
+],
+[
+"maintained",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 379.336,
+"e": 380.002,
+"words": [
+[
+"to",
+false
+],
+[
+"be",
+false
+],
+[
+"honest",
+false
+],
+[
+"with",
+false
+],
+[
+"you.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 380.024,
+"e": 380.836,
+"words": [
+[
+"Alright,",
+false
+],
+[
+"so",
+false
+],
+[
+"my",
+false
+],
+[
+"answer",
+false
+],
+[
+"is:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 380.856,
+"e": 382.02,
+"words": [
+[
+"yes,",
+false
+],
+[
+"very",
+false
+],
+[
+"fair.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 382.04,
+"e": 382.692,
+"words": [
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"is",
+false
+],
+[
+"a",
+false
+],
+[
+"condo",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 382.712,
+"e": 383.268,
+"words": [
+[
+"that",
+false
+],
+[
+"I",
+false
+],
+[
+"myself",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 383.288,
+"e": 384.356,
+"words": [
+[
+"am",
+false
+],
+[
+"also",
+false
+],
+[
+"considering.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 384.376,
+"e": 385.524,
+"words": [
+[
+"That",
+false
+],
+[
+"is",
+false
+],
+[
+"a",
+false
+],
+[
+"very",
+false
+],
+[
+"good",
+false
+],
+[
+"resale",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 385.544,
+"e": 386.468,
+"words": [
+[
+"condo",
+false
+],
+[
+"near",
+false
+],
+[
+"MRT",
+false
+],
+[
+"freehold",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 386.488,
+"e": 387.252,
+"words": [
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"very",
+false
+],
+[
+"rare.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 387.272,
+"e": 387.922,
+"words": [
+[
+"The",
+false
+],
+[
+"last",
+false
+],
+[
+"two",
+false
+],
+[
+"years",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 388.168,
+"e": 389.028,
+"words": [
+[
+"it",
+false
+],
+[
+"sold",
+false
+],
+[
+"for",
+false
+],
+[
+"about",
+false
+],
+[
+"$2,000",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 389.048,
+"e": 390.42,
+"words": [
+[
+"to",
+false
+],
+[
+"$2,200",
+false
+],
+[
+"PSF,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 390.44,
+"e": 390.868,
+"words": [
+[
+"And",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"Mall",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 390.888,
+"e": 391.972,
+"words": [
+[
+"just",
+false
+],
+[
+"recently",
+false
+],
+[
+"finished",
+false
+],
+[
+"a",
+false
+],
+[
+"$50",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 391.992,
+"e": 392.516,
+"words": [
+[
+"million",
+false
+],
+[
+"upgrade",
+false
+],
+[
+"this",
+false
+],
+[
+"year",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 392.536,
+"e": 393.492,
+"words": [
+[
+"so",
+false
+],
+[
+"it's",
+false
+],
+[
+"more",
+false
+],
+[
+"family-focused",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 393.512,
+"e": 394.132,
+"words": [
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"very",
+false
+],
+[
+"good",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 394.152,
+"e": 394.66,
+"words": [
+[
+"for",
+false
+],
+[
+"both",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 394.68,
+"e": 395.892,
+"words": [
+[
+"and",
+false
+],
+[
+"also",
+false
+],
+[
+"City",
+false
+],
+[
+"Square,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 395.912,
+"e": 396.436,
+"words": [
+[
+"But",
+false
+],
+[
+"here's",
+false
+],
+[
+"what",
+false
+],
+[
+"most",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 396.456,
+"e": 397.076,
+"words": [
+[
+"people",
+false
+],
+[
+"don't",
+false
+],
+[
+"see.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 397.096,
+"e": 397.7,
+"words": [
+[
+"Look",
+false
+],
+[
+"at",
+false
+],
+[
+"the",
+false
+],
+[
+"floor",
+false
+],
+[
+"plan",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 397.72,
+"e": 398.548,
+"words": [
+[
+"of",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"Residences.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 398.568,
+"e": 399.332,
+"words": [
+[
+"You",
+false
+],
+[
+"see",
+false
+],
+[
+"the",
+false
+],
+[
+"yellow",
+false
+],
+[
+"parts?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 399.352,
+"e": 400.308,
+"words": [
+[
+"Those",
+false
+],
+[
+"are",
+false
+],
+[
+"bay",
+false
+],
+[
+"windows,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 400.328,
+"e": 401.076,
+"words": [
+[
+"Bay",
+false
+],
+[
+"windows",
+false
+],
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"bedrooms",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 401.096,
+"e": 401.764,
+"words": [
+[
+"and",
+false
+],
+[
+"also",
+false
+],
+[
+"the",
+false
+],
+[
+"toilets.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 401.784,
+"e": 402.532,
+"words": [
+[
+"Unusable",
+false
+],
+[
+"space.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 402.552,
+"e": 403.14,
+"words": [
+[
+"So",
+false
+],
+[
+"you'll",
+false
+],
+[
+"be",
+false
+],
+[
+"paying",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 403.16,
+"e": 404.324,
+"words": [
+[
+"for",
+false
+],
+[
+"this",
+false
+],
+[
+"unusable",
+false
+],
+[
+"space",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 404.344,
+"e": 404.756,
+"words": [
+[
+"and",
+false
+],
+[
+"not",
+false
+],
+[
+"only",
+false
+],
+[
+"that",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 404.776,
+"e": 405.145,
+"words": [
+[
+"you're",
+false
+],
+[
+"paying",
+false
+],
+[
+"for",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 405.165,
+"e": 405.556,
+"words": [
+[
+"aircon",
+false
+],
+[
+"ledges",
+false
+],
+[
+"also.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 405.576,
+"e": 407.028,
+"words": [
+[
+"So",
+false
+],
+[
+"this",
+false
+],
+[
+"1,216",
+false
+],
+[
+"sq",
+false
+],
+[
+"ft",
+false
+],
+[
+"unit",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 407.048,
+"e": 407.636,
+"words": [
+[
+"I've",
+false
+],
+[
+"counted:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 407.656,
+"e": 408.836,
+"words": [
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"take",
+false
+],
+[
+"out",
+false
+],
+[
+"the",
+false
+],
+[
+"bay",
+false
+],
+[
+"windows",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 408.856,
+"e": 409.62,
+"words": [
+[
+"you",
+false
+],
+[
+"take",
+false
+],
+[
+"out",
+false
+],
+[
+"the",
+false
+],
+[
+"aircon",
+false
+],
+[
+"ledge",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 409.64,
+"e": 410.404,
+"words": [
+[
+"the",
+false
+],
+[
+"space",
+false
+],
+[
+"that",
+false
+],
+[
+"is",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 410.424,
+"e": 411.412,
+"words": [
+[
+"usable",
+false
+],
+[
+"is",
+false
+],
+[
+"about",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 411.432,
+"e": 414.196,
+"words": [
+[
+"I",
+false
+],
+[
+"think,",
+false
+],
+[
+"1,080",
+false
+],
+[
+"sq",
+false
+],
+[
+"ft.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 414.216,
+"e": 415.66,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"buy",
+false
+],
+[
+"at",
+false
+],
+[
+"$2,000",
+false
+],
+[
+"PSF",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 415.68,
+"e": 416.916,
+"words": [
+[
+"you're",
+false
+],
+[
+"paying",
+false
+],
+[
+"about",
+false
+],
+[
+"$200,000",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 416.936,
+"e": 418.5,
+"words": [
+[
+"for",
+false
+],
+[
+"this",
+false
+],
+[
+"unusable",
+false
+],
+[
+"space.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 418.52,
+"e": 419.044,
+"words": [
+[
+"So",
+false
+],
+[
+"yes,",
+false
+],
+[
+"it",
+false
+],
+[
+"looks",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 419.064,
+"e": 419.94,
+"words": [
+[
+"like",
+false
+],
+[
+"it's",
+false
+],
+[
+"cheaper",
+false
+],
+[
+"but",
+false
+],
+[
+"you're",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 419.96,
+"e": 421.252,
+"words": [
+[
+"paying",
+false
+],
+[
+"for",
+false
+],
+[
+"space",
+false
+],
+[
+"you",
+false
+],
+[
+"cannot",
+false
+],
+[
+"use.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 421.272,
+"e": 421.988,
+"words": [
+[
+"And",
+false
+],
+[
+"a",
+false
+],
+[
+"new",
+false
+],
+[
+"launch",
+false
+],
+[
+"today",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 422.008,
+"e": 422.754,
+"words": [
+[
+"like",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 422.824,
+"e": 423.73,
+"words": [
+[
+"will",
+false
+],
+[
+"not",
+false
+],
+[
+"come",
+false
+],
+[
+"with",
+false
+],
+[
+"bay",
+false
+],
+[
+"windows.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 423.864,
+"e": 424.052,
+"words": [
+[
+"The",
+false
+],
+[
+"aircon",
+false
+],
+[
+"ledge",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 424.072,
+"e": 424.932,
+"words": [
+[
+"is",
+false
+],
+[
+"also",
+false
+],
+[
+"not",
+false
+],
+[
+"that",
+false
+],
+[
+"big.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 424.952,
+"e": 425.396,
+"words": [
+[
+"So",
+false
+],
+[
+"from",
+false
+],
+[
+"a",
+false
+],
+[
+"different",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 425.416,
+"e": 426.016,
+"words": [
+[
+"perspective",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 426.152,
+"e": 427.22,
+"words": [
+[
+"resale",
+false
+],
+[
+"and",
+false
+],
+[
+"new",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 427.24,
+"e": 427.78,
+"words": [
+[
+"launch",
+false
+],
+[
+"are",
+false
+],
+[
+"two",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 427.8,
+"e": 428.532,
+"words": [
+[
+"very",
+false
+],
+[
+"different",
+false
+],
+[
+"products.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 428.552,
+"e": 428.612,
+"words": [
+[
+"You",
+false
+],
+[
+"have",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 428.632,
+"e": 429.012,
+"words": [
+[
+"to",
+false
+],
+[
+"understand",
+false
+],
+[
+"that.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 429.032,
+"e": 430.228,
+"words": [
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"got",
+false
+],
+[
+"its",
+false
+],
+[
+"key",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 430.248,
+"e": 430.868,
+"words": [
+[
+"collection",
+false
+],
+[
+"in",
+false
+],
+[
+"2009",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 430.888,
+"e": 431.492,
+"words": [
+[
+"but",
+false
+],
+[
+"by",
+false
+],
+[
+"the",
+false
+],
+[
+"time",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 431.512,
+"e": 432.308,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+],
+[
+"is",
+false
+],
+[
+"ready",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 432.328,
+"e": 432.82,
+"words": [
+[
+"it's",
+false
+],
+[
+"about",
+false
+],
+[
+"20",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 432.84,
+"e": 433.604,
+"words": [
+[
+"years",
+false
+],
+[
+"older",
+false
+],
+[
+"already.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 433.624,
+"e": 434.18,
+"words": [
+[
+"And",
+false
+],
+[
+"yes,",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 434.2,
+"e": 434.652,
+"words": [
+[
+"is",
+false
+],
+[
+"freehold",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 434.672,
+"e": 435.554,
+"words": [
+[
+"near",
+false
+],
+[
+"MRT,",
+false
+],
+[
+"whatever.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 435.608,
+"e": 436.356,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+],
+[
+"is",
+false
+],
+[
+"also",
+false
+],
+[
+"near",
+false
+],
+[
+"MRT",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 436.376,
+"e": 436.836,
+"words": [
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 436.856,
+"e": 437.524,
+"words": [
+[
+"So,",
+false
+],
+[
+"but",
+false
+],
+[
+"the",
+false
+],
+[
+"thing",
+false
+],
+[
+"is",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 437.544,
+"e": 437.892,
+"words": [
+[
+"have",
+false
+],
+[
+"you",
+false
+],
+[
+"planned",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 437.912,
+"e": 438.532,
+"words": [
+[
+"for",
+false
+],
+[
+"renovation?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 438.552,
+"e": 438.916,
+"words": [
+[
+"For",
+false
+],
+[
+"something",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 438.936,
+"e": 439.401,
+"words": [
+[
+"like",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 439.421,
+"e": 440.1,
+"words": [
+[
+"a",
+false
+],
+[
+"20-year-old",
+false
+],
+[
+"unit,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 440.12,
+"e": 440.324,
+"words": [
+[
+"If",
+false
+],
+[
+"you",
+false
+],
+[
+"want",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 440.344,
+"e": 441.122,
+"words": [
+[
+"to",
+false
+],
+[
+"redo",
+false
+],
+[
+"the",
+false
+],
+[
+"kitchen",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 441.224,
+"e": 441.908,
+"words": [
+[
+"toilets,",
+false
+],
+[
+"flooring\u2026",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 441.928,
+"e": 442.444,
+"words": [
+[
+"based",
+false
+],
+[
+"on",
+false
+],
+[
+"my",
+false
+],
+[
+"own",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 442.464,
+"e": 442.772,
+"words": [
+[
+"clients",
+false
+],
+[
+"that",
+false
+],
+[
+"bought",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 442.792,
+"e": 443.284,
+"words": [
+[
+"at",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 443.304,
+"e": 443.54,
+"words": [
+[
+"because",
+false
+],
+[
+"my",
+false
+],
+[
+"clients",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 443.56,
+"e": 444.116,
+"words": [
+[
+"also",
+false
+],
+[
+"bought",
+false
+],
+[
+"there",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 444.136,
+"e": 445.012,
+"words": [
+[
+"they",
+false
+],
+[
+"spent",
+false
+],
+[
+"about",
+false
+],
+[
+"$150K",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 445.032,
+"e": 445.86,
+"words": [
+[
+"to",
+false
+],
+[
+"$200K",
+false
+],
+[
+"on",
+false
+],
+[
+"renovation",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 445.88,
+"e": 446.404,
+"words": [
+[
+"for",
+false
+],
+[
+"a",
+false
+],
+[
+"3-bedroom.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 446.424,
+"e": 446.916,
+"words": [
+[
+"And",
+false
+],
+[
+"to",
+false
+],
+[
+"me",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 446.936,
+"e": 447.38,
+"words": [
+[
+"this",
+false
+],
+[
+"number",
+false
+],
+[
+"doesn't",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 447.4,
+"e": 447.892,
+"words": [
+[
+"really",
+false
+],
+[
+"make",
+false
+],
+[
+"sense",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 447.912,
+"e": 448.468,
+"words": [
+[
+"because",
+false
+],
+[
+"for",
+false
+],
+[
+"the",
+false
+],
+[
+"same",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 448.488,
+"e": 449.442,
+"words": [
+[
+"amount",
+false
+],
+[
+"of",
+false
+],
+[
+"$200,000",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 449.496,
+"e": 449.844,
+"words": [
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"put",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 449.864,
+"e": 450.596,
+"words": [
+[
+"it",
+false
+],
+[
+"into",
+false
+],
+[
+"property",
+false
+],
+[
+"instead",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 450.616,
+"e": 451.204,
+"words": [
+[
+"you",
+false
+],
+[
+"can",
+false
+],
+[
+"actually",
+false
+],
+[
+"buy",
+false
+],
+[
+"a",
+false
+],
+[
+"property",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 451.224,
+"e": 452.172,
+"words": [
+[
+"that's",
+false
+],
+[
+"worth",
+false
+],
+[
+"an",
+false
+],
+[
+"additional",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 452.192,
+"e": 453.012,
+"words": [
+[
+"$600,000",
+false
+],
+[
+"to",
+false
+],
+[
+"$700,000",
+false
+],
+[
+"more.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 453.032,
+"e": 453.682,
+"words": [
+[
+"What",
+false
+],
+[
+"do",
+false
+],
+[
+"I",
+false
+],
+[
+"mean?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 453.72,
+"e": 454.354,
+"words": [
+[
+"At",
+false
+],
+[
+"$2",
+false
+],
+[
+"million",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 454.408,
+"e": 455.14,
+"words": [
+[
+"you'll",
+false
+],
+[
+"put",
+false
+],
+[
+"down",
+false
+],
+[
+"about",
+false
+],
+[
+"$600K",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 455.16,
+"e": 455.3,
+"words": [
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 455.32,
+"e": 455.972,
+"words": [
+[
+"If",
+false
+],
+[
+"you",
+false
+],
+[
+"buy",
+false
+],
+[
+"resale",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 455.992,
+"e": 457.028,
+"words": [
+[
+"you",
+false
+],
+[
+"add",
+false
+],
+[
+"$200K",
+false
+],
+[
+"renovation",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 457.048,
+"e": 457.572,
+"words": [
+[
+"you're",
+false
+],
+[
+"putting",
+false
+],
+[
+"in",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 457.592,
+"e": 458.708,
+"words": [
+[
+"about",
+false
+],
+[
+"$800K",
+false
+],
+[
+"in",
+false
+],
+[
+"cash.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 458.728,
+"e": 459.876,
+"words": [
+[
+"But",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"put",
+false
+],
+[
+"the",
+false
+],
+[
+"same",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 459.896,
+"e": 461.092,
+"words": [
+[
+"$800K",
+false
+],
+[
+"into",
+false
+],
+[
+"a",
+false
+],
+[
+"new",
+false
+],
+[
+"launch",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 461.112,
+"e": 462.29,
+"words": [
+[
+"no",
+false
+],
+[
+"renovation",
+false
+],
+[
+"needed.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 463.24,
+"e": 464.308,
+"words": [
+[
+"The",
+false
+],
+[
+"$800K",
+false
+],
+[
+"can",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 464.328,
+"e": 465.858,
+"words": [
+[
+"you",
+false
+],
+[
+"up",
+false
+],
+[
+"to",
+false
+],
+[
+"$2.6",
+false
+],
+[
+"to",
+false
+],
+[
+"$2.7",
+false
+],
+[
+"million.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 466.024,
+"e": 467.012,
+"words": [
+[
+"So",
+false
+],
+[
+"why",
+false
+],
+[
+"would",
+false
+],
+[
+"you",
+false
+],
+[
+"lower",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 467.032,
+"e": 468.036,
+"words": [
+[
+"your",
+false
+],
+[
+"investment",
+false
+],
+[
+"exposure",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 468.056,
+"e": 468.908,
+"words": [
+[
+"if",
+false
+],
+[
+"you're",
+false
+],
+[
+"going",
+false
+],
+[
+"to",
+false
+],
+[
+"spend",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 468.928,
+"e": 469.954,
+"words": [
+[
+"the",
+false
+],
+[
+"money",
+false
+],
+[
+"anyway?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 470.008,
+"e": 470.436,
+"words": [
+[
+"So",
+false
+],
+[
+"something",
+false
+],
+[
+"for",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 470.456,
+"e": 470.868,
+"words": [
+[
+"you",
+false
+],
+[
+"to",
+false
+],
+[
+"think",
+false
+],
+[
+"about.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 470.888,
+"e": 471.892,
+"words": [
+[
+"I'm",
+false
+],
+[
+"not",
+false
+],
+[
+"saying",
+false
+],
+[
+"resale",
+false
+],
+[
+"is",
+false
+],
+[
+"bad.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 471.912,
+"e": 472.804,
+"words": [
+[
+"I'm",
+false
+],
+[
+"not",
+false
+],
+[
+"saying",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"is",
+false
+],
+[
+"bad.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 472.824,
+"e": 473.108,
+"words": [
+[
+"I'm",
+false
+],
+[
+"saying",
+false
+],
+[
+"it's",
+false
+],
+[
+"a",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 473.128,
+"e": 473.748,
+"words": [
+[
+"very",
+false
+],
+[
+"different",
+false
+],
+[
+"product.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 473.768,
+"e": 474.596,
+"words": [
+[
+"In",
+false
+],
+[
+"fact,",
+false
+],
+[
+"I",
+false
+],
+[
+"recommended",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 474.616,
+"e": 475.292,
+"words": [
+[
+"my",
+false
+],
+[
+"client",
+false
+],
+[
+"to",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 475.312,
+"e": 475.748,
+"words": [
+[
+"City",
+false
+],
+[
+"Square.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 475.768,
+"e": 476.176,
+"words": [
+[
+"It's",
+false
+],
+[
+"like",
+false
+],
+[
+"today",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 476.196,
+"e": 476.404,
+"words": [
+[
+"one",
+false
+],
+[
+"person",
+false
+],
+[
+"wants",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 476.424,
+"e": 476.804,
+"words": [
+[
+"to",
+false
+],
+[
+"buy",
+false
+],
+[
+"an",
+false
+],
+[
+"iPhone",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 476.824,
+"e": 477.508,
+"words": [
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"your",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 477.528,
+"e": 478.128,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 478.184,
+"e": 478.372,
+"words": [
+[
+"Another",
+false
+],
+[
+"person",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 478.392,
+"e": 478.932,
+"words": [
+[
+"buys",
+false
+],
+[
+"a",
+false
+],
+[
+"Nokia.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 478.952,
+"e": 479.508,
+"words": [
+[
+"Yeah,",
+false
+],
+[
+"Nokia",
+false
+],
+[
+"is",
+false
+],
+[
+"cheaper",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 479.528,
+"e": 480.076,
+"words": [
+[
+"but",
+false
+],
+[
+"are",
+false
+],
+[
+"you",
+false
+],
+[
+"sure",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 480.096,
+"e": 480.468,
+"words": [
+[
+"you",
+false
+],
+[
+"want",
+false
+],
+[
+"that?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 480.488,
+"e": 481.06,
+"words": [
+[
+"So",
+false
+],
+[
+"not",
+false
+],
+[
+"only",
+false
+],
+[
+"that",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 481.08,
+"e": 482.05,
+"words": [
+[
+"have",
+false
+],
+[
+"you",
+false
+],
+[
+"planned",
+false
+],
+[
+"for",
+false
+],
+[
+"maintenance?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 482.28,
+"e": 484.084,
+"words": [
+[
+"Older",
+false
+],
+[
+"buildings",
+false
+],
+[
+"generally",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 484.104,
+"e": 484.756,
+"words": [
+[
+"will",
+false
+],
+[
+"need",
+false
+],
+[
+"more",
+false
+],
+[
+"repairs.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 484.776,
+"e": 485.7,
+"words": [
+[
+"The",
+false
+],
+[
+"lift,",
+false
+],
+[
+"the",
+false
+],
+[
+"pipe",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 485.72,
+"e": 486.468,
+"words": [
+[
+"the",
+false
+],
+[
+"pool",
+false
+],
+[
+"and",
+false
+],
+[
+"everything.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 486.488,
+"e": 487.38,
+"words": [
+[
+"Yeah,",
+false
+],
+[
+"freehold",
+false
+],
+[
+"means",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 487.4,
+"e": 487.892,
+"words": [
+[
+"no",
+false
+],
+[
+"lease",
+false
+],
+[
+"decay",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 487.912,
+"e": 488.516,
+"words": [
+[
+"but",
+false
+],
+[
+"freehold",
+false
+],
+[
+"will",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 488.536,
+"e": 489.076,
+"words": [
+[
+"not",
+false
+],
+[
+"stop",
+false
+],
+[
+"a",
+false
+],
+[
+"building",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 489.096,
+"e": 489.762,
+"words": [
+[
+"from",
+false
+],
+[
+"getting",
+false
+],
+[
+"old.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 489.784,
+"e": 490.516,
+"words": [
+[
+"Trust",
+false
+],
+[
+"me,",
+false
+],
+[
+"even",
+false
+],
+[
+"I'm",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 490.536,
+"e": 491.22,
+"words": [
+[
+"staying",
+false
+],
+[
+"in",
+false
+],
+[
+"a",
+false
+],
+[
+"freehold",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 491.24,
+"e": 491.668,
+"words": [
+[
+"condo",
+false
+],
+[
+"right",
+false
+],
+[
+"now",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 491.688,
+"e": 492.228,
+"words": [
+[
+"with",
+false
+],
+[
+"my",
+false
+],
+[
+"parents.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 492.248,
+"e": 492.676,
+"words": [
+[
+"It's",
+false
+],
+[
+"not",
+false
+],
+[
+"so",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 492.696,
+"e": 493.296,
+"words": [
+[
+"straightforward.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 493.48,
+"e": 493.876,
+"words": [
+[
+"So",
+false
+],
+[
+"which",
+false
+],
+[
+"one",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 493.896,
+"e": 494.66,
+"words": [
+[
+"is",
+false
+],
+[
+"better",
+false
+],
+[
+"for",
+false
+],
+[
+"you?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 494.68,
+"e": 495.38,
+"words": [
+[
+"Ultimately",
+false
+],
+[
+"it",
+false
+],
+[
+"depends",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 495.4,
+"e": 496.228,
+"words": [
+[
+"on",
+false
+],
+[
+"your",
+false
+],
+[
+"main",
+false
+],
+[
+"goal.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 496.248,
+"e": 496.932,
+"words": [
+[
+"What's",
+false
+],
+[
+"your",
+false
+],
+[
+"holding",
+false
+],
+[
+"period?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 496.952,
+"e": 497.428,
+"words": [
+[
+"What's",
+false
+],
+[
+"the",
+false
+],
+[
+"end",
+false
+],
+[
+"goal",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 497.448,
+"e": 498.066,
+"words": [
+[
+"you",
+false
+],
+[
+"want",
+false
+],
+[
+"to",
+false
+],
+[
+"achieve?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 498.152,
+"e": 498.756,
+"words": [
+[
+"If,",
+false
+],
+[
+"for",
+false
+],
+[
+"example",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 498.776,
+"e": 499.38,
+"words": [
+[
+"just",
+false
+],
+[
+"to",
+false
+],
+[
+"simplify:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 499.4,
+"e": 500.26,
+"words": [
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"have",
+false
+],
+[
+"to",
+false
+],
+[
+"move",
+false
+],
+[
+"in",
+false
+],
+[
+"now",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 500.28,
+"e": 500.74,
+"words": [
+[
+"then",
+false
+],
+[
+"just",
+false
+],
+[
+"go",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 500.76,
+"e": 501.348,
+"words": [
+[
+"for",
+false
+],
+[
+"City",
+false
+],
+[
+"Square.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 501.368,
+"e": 501.924,
+"words": [
+[
+"You're",
+false
+],
+[
+"okay",
+false
+],
+[
+"to",
+false
+],
+[
+"renovate",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 501.944,
+"e": 502.516,
+"words": [
+[
+"spend",
+false
+],
+[
+"the",
+false
+],
+[
+"money.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 502.536,
+"e": 503.348,
+"words": [
+[
+"But",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"want",
+false
+],
+[
+"to",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 503.368,
+"e": 503.908,
+"words": [
+[
+"into",
+false
+],
+[
+"something",
+false
+],
+[
+"new",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 503.928,
+"e": 504.628,
+"words": [
+[
+"be",
+false
+],
+[
+"the",
+false
+],
+[
+"very",
+false
+],
+[
+"first",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 504.648,
+"e": 505.364,
+"words": [
+[
+"person",
+false
+],
+[
+"to",
+false
+],
+[
+"stay",
+false
+],
+[
+"there",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 505.384,
+"e": 506.306,
+"words": [
+[
+"progressive",
+false
+],
+[
+"payment",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 506.552,
+"e": 507.097,
+"words": [
+[
+"can",
+false
+],
+[
+"wait,",
+false
+],
+[
+"fresh",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 507.117,
+"e": 507.492,
+"words": [
+[
+"lease",
+false
+],
+[
+"and",
+false
+],
+[
+"everything",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 507.512,
+"e": 508.436,
+"words": [
+[
+"then",
+false
+],
+[
+"go",
+false
+],
+[
+"for",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 508.456,
+"e": 509.452,
+"words": [
+[
+"Both",
+false
+],
+[
+"are",
+false
+],
+[
+"very",
+false
+],
+[
+"different",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 509.472,
+"e": 509.556,
+"words": [
+[
+"products.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 509.576,
+"e": 509.972,
+"words": [
+[
+"This",
+false
+],
+[
+"is",
+false
+],
+[
+"the",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 509.992,
+"e": 510.5,
+"words": [
+[
+"Farrer",
+false
+],
+[
+"Park",
+false
+],
+[
+"area.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 510.52,
+"e": 511.428,
+"words": [
+[
+"Okay,",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"know",
+false
+],
+[
+"this",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 511.448,
+"e": 512.196,
+"words": [
+[
+"it",
+false
+],
+[
+"attracts",
+false
+],
+[
+"a",
+false
+],
+[
+"certain",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 512.216,
+"e": 512.914,
+"words": [
+[
+"type",
+false
+],
+[
+"of",
+false
+],
+[
+"crowd.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 513.016,
+"e": 513.46,
+"words": [
+[
+"Let's",
+false
+],
+[
+"put",
+false
+],
+[
+"it",
+false
+],
+[
+"that",
+false
+],
+[
+"way.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 513.48,
+"e": 514.244,
+"words": [
+[
+"And",
+false
+],
+[
+"I",
+false
+],
+[
+"can't",
+false
+],
+[
+"talk",
+false
+],
+[
+"so",
+false
+],
+[
+"much",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 514.264,
+"e": 514.772,
+"words": [
+[
+"about",
+false
+],
+[
+"it",
+false
+],
+[
+"on",
+false
+],
+[
+"YouTube",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 514.792,
+"e": 515.3,
+"words": [
+[
+"because",
+false
+],
+[
+"if",
+false
+],
+[
+"not",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 515.32,
+"e": 516.034,
+"words": [
+[
+"I'll",
+false
+],
+[
+"get",
+false
+],
+[
+"in",
+false
+],
+[
+"trouble.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 516.312,
+"e": 516.692,
+"words": [
+[
+"In",
+false
+],
+[
+"fact,",
+false
+],
+[
+"I",
+false
+],
+[
+"don't",
+false
+],
+[
+"even",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 516.712,
+"e": 517.396,
+"words": [
+[
+"think",
+false
+],
+[
+"it's",
+false
+],
+[
+"a",
+false
+],
+[
+"big",
+false
+],
+[
+"problem",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 517.416,
+"e": 518.404,
+"words": [
+[
+"but",
+false
+],
+[
+"it's",
+false
+],
+[
+"just",
+false
+],
+[
+"a",
+false
+],
+[
+"thing,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 518.424,
+"e": 519.172,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"want,",
+false
+],
+[
+"contact",
+false
+],
+[
+"me.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 519.192,
+"e": 519.46,
+"words": [
+[
+"I'll",
+false
+],
+[
+"share",
+false
+],
+[
+"with",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 519.48,
+"e": 519.972,
+"words": [
+[
+"you",
+false
+],
+[
+"more",
+false
+],
+[
+"over",
+false
+],
+[
+"Zoom.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 519.992,
+"e": 520.58,
+"words": [
+[
+"But",
+false
+],
+[
+"put",
+false
+],
+[
+"it",
+false
+],
+[
+"this",
+false
+],
+[
+"way:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 520.6,
+"e": 521.492,
+"words": [
+[
+"before",
+false
+],
+[
+"you",
+false
+],
+[
+"come",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 521.512,
+"e": 522.5,
+"words": [
+[
+"to",
+false
+],
+[
+"an",
+false
+],
+[
+"early",
+false
+],
+[
+"conclusion",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 522.52,
+"e": 523.716,
+"words": [
+[
+"on",
+false
+],
+[
+"Farrer",
+false
+],
+[
+"Park,",
+false
+],
+[
+"please",
+false
+],
+[
+"walk",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 523.736,
+"e": 524.484,
+"words": [
+[
+"the",
+false
+],
+[
+"ground",
+false
+],
+[
+"first.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 524.504,
+"e": 525.54,
+"words": [
+[
+"Go",
+false
+],
+[
+"to",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+],
+[
+"Mall",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 525.56,
+"e": 526.804,
+"words": [
+[
+"go",
+false
+],
+[
+"to",
+false
+],
+[
+"Farrer",
+false
+],
+[
+"Park",
+false
+],
+[
+"MRT",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 526.824,
+"e": 528.738,
+"words": [
+[
+"walk",
+false
+],
+[
+"around,",
+false
+],
+[
+"see,",
+false
+],
+[
+"explore.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 529.032,
+"e": 529.716,
+"words": [
+[
+"Don't",
+false
+],
+[
+"fall",
+false
+],
+[
+"for",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 529.736,
+"e": 530.692,
+"words": [
+[
+"your",
+false
+],
+[
+"own",
+false
+],
+[
+"bias",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 530.712,
+"e": 531.364,
+"words": [
+[
+"and",
+false
+],
+[
+"don't",
+false
+],
+[
+"just",
+false
+],
+[
+"listen",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 531.384,
+"e": 532.274,
+"words": [
+[
+"to",
+false
+],
+[
+"what",
+false
+],
+[
+"people",
+false
+],
+[
+"say.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 532.328,
+"e": 532.948,
+"words": [
+[
+"Explore",
+false
+],
+[
+"there",
+false
+],
+[
+"first.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 532.968,
+"e": 533.73,
+"words": [
+[
+"Because",
+false
+],
+[
+"personally",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 533.96,
+"e": 534.532,
+"words": [
+[
+"because",
+false
+],
+[
+"I",
+false
+],
+[
+"have",
+false
+],
+[
+"so",
+false
+],
+[
+"many",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 534.552,
+"e": 534.932,
+"words": [
+[
+"clients",
+false
+],
+[
+"in",
+false
+],
+[
+"Farrer",
+false
+],
+[
+"Park",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 534.952,
+"e": 535.636,
+"words": [
+[
+"I",
+false
+],
+[
+"also",
+false
+],
+[
+"explore",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 535.656,
+"e": 536.164,
+"words": [
+[
+"the",
+false
+],
+[
+"area",
+false
+],
+[
+"a",
+false
+],
+[
+"lot",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 536.184,
+"e": 536.852,
+"words": [
+[
+"like",
+false
+],
+[
+"Kerrisdale",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 536.872,
+"e": 537.455,
+"words": [
+[
+"City",
+false
+],
+[
+"Square",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 537.475,
+"e": 538.052,
+"words": [
+[
+"Sturdee",
+false
+],
+[
+"Residences",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 538.072,
+"e": 538.46,
+"words": [
+[
+"Kentish",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 538.48,
+"e": 538.772,
+"words": [
+[
+"Uptown",
+false
+],
+[
+"@",
+false
+],
+[
+"Farrer.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 538.792,
+"e": 539.012,
+"words": [
+[
+"I",
+false
+],
+[
+"think",
+false
+],
+[
+"we've",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 539.032,
+"e": 539.38,
+"words": [
+[
+"been",
+false
+],
+[
+"there",
+false
+],
+[
+"before.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 539.4,
+"e": 540.052,
+"words": [
+[
+"A",
+false
+],
+[
+"lot",
+false
+],
+[
+"of",
+false
+],
+[
+"my",
+false
+],
+[
+"clients",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 540.072,
+"e": 540.884,
+"words": [
+[
+"at",
+false
+],
+[
+"first",
+false
+],
+[
+"also",
+false
+],
+[
+"had",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 540.904,
+"e": 541.236,
+"words": [
+[
+"similar",
+false
+],
+[
+"concerns",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 541.256,
+"e": 541.956,
+"words": [
+[
+"for",
+false
+],
+[
+"those",
+false
+],
+[
+"who",
+false
+],
+[
+"are",
+false
+],
+[
+"not",
+false
+],
+[
+"familiar",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 541.976,
+"e": 542.468,
+"words": [
+[
+"with",
+false
+],
+[
+"this",
+false
+],
+[
+"area.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 542.488,
+"e": 543.572,
+"words": [
+[
+"But",
+false
+],
+[
+"once",
+false
+],
+[
+"they",
+false
+],
+[
+"go",
+false
+],
+[
+"down",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 543.592,
+"e": 544.29,
+"words": [
+[
+"walk",
+false
+],
+[
+"the",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 544.392,
+"e": 545.188,
+"words": [
+[
+"spend",
+false
+],
+[
+"the",
+false
+],
+[
+"weekday,",
+false
+],
+[
+"weekend",
+false
+],
+[
+"there",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 545.208,
+"e": 545.476,
+"words": [
+[
+"they",
+false
+],
+[
+"may",
+false
+],
+[
+"actually",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 545.496,
+"e": 546.164,
+"words": [
+[
+"be",
+false
+],
+[
+"quite",
+false
+],
+[
+"okay",
+false
+],
+[
+"with",
+false
+],
+[
+"it.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 546.184,
+"e": 546.804,
+"words": [
+[
+"I",
+false
+],
+[
+"mean,",
+false
+],
+[
+"personally",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 546.824,
+"e": 547.3,
+"words": [
+[
+"I'm",
+false
+],
+[
+"also",
+false
+],
+[
+"very",
+false
+],
+[
+"okay.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 547.32,
+"e": 547.988,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"after",
+false
+],
+[
+"walking",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 548.008,
+"e": 548.564,
+"words": [
+[
+"around",
+false
+],
+[
+"the",
+false
+],
+[
+"area",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 548.584,
+"e": 549.204,
+"words": [
+[
+"you",
+false
+],
+[
+"still",
+false
+],
+[
+"cannot",
+false
+],
+[
+"take",
+false
+],
+[
+"it",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 549.224,
+"e": 550.372,
+"words": [
+[
+"then",
+false
+],
+[
+"don't",
+false
+],
+[
+"go",
+false
+],
+[
+"for",
+false
+],
+[
+"it.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 550.392,
+"e": 551.012,
+"words": [
+[
+"But",
+false
+],
+[
+"at",
+false
+],
+[
+"least",
+false
+],
+[
+"explore",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 551.032,
+"e": 551.636,
+"words": [
+[
+"the",
+false
+],
+[
+"area",
+false
+],
+[
+"first.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 551.656,
+"e": 552.5,
+"words": [
+[
+"Decide",
+false
+],
+[
+"based",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 552.52,
+"e": 553.316,
+"words": [
+[
+"on",
+false
+],
+[
+"what",
+false
+],
+[
+"you",
+false
+],
+[
+"see",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 553.336,
+"e": 553.86,
+"words": [
+[
+"not",
+false
+],
+[
+"just",
+false
+],
+[
+"what",
+false
+],
+[
+"other",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 553.88,
+"e": 554.42,
+"words": [
+[
+"people",
+false
+],
+[
+"say.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 554.44,
+"e": 555.3,
+"words": [
+[
+"That",
+false
+],
+[
+"applies",
+false
+],
+[
+"to",
+false
+],
+[
+"property",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 555.32,
+"e": 556.132,
+"words": [
+[
+"and",
+false
+],
+[
+"it",
+false
+],
+[
+"applies",
+false
+],
+[
+"to",
+false
+],
+[
+"most",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 556.152,
+"e": 556.596,
+"words": [
+[
+"of",
+false
+],
+[
+"how",
+false
+],
+[
+"you",
+false
+],
+[
+"live",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 556.616,
+"e": 557.156,
+"words": [
+[
+"life",
+false
+],
+[
+"in",
+false
+],
+[
+"general",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 557.176,
+"e": 557.86,
+"words": [
+[
+"to",
+false
+],
+[
+"be",
+false
+],
+[
+"honest",
+false
+],
+[
+"with",
+false
+],
+[
+"you.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 557.88,
+"e": 558.452,
+"words": [
+[
+"Okay,",
+false
+],
+[
+"so",
+false
+],
+[
+"basically",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 558.472,
+"e": 558.82,
+"words": [
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"whole",
+false
+],
+[
+"video",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 558.84,
+"e": 559.714,
+"words": [
+[
+"I",
+false
+],
+[
+"covered",
+false
+],
+[
+"3",
+false
+],
+[
+"things:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 559.848,
+"e": 560.66,
+"words": [
+[
+"pricing,",
+false
+],
+[
+"City",
+false
+],
+[
+"Square",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 560.68,
+"e": 561.572,
+"words": [
+[
+"and",
+false
+],
+[
+"also",
+false
+],
+[
+"the",
+false
+],
+[
+"last",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 561.592,
+"e": 562.18,
+"words": [
+[
+"one,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 562.2,
+"e": 562.644,
+"words": [
+[
+"So",
+false
+],
+[
+"now",
+false
+],
+[
+"what",
+false
+],
+[
+"would",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 562.664,
+"e": 562.98,
+"words": [
+[
+"I",
+false
+],
+[
+"do",
+false
+],
+[
+"if",
+false
+],
+[
+"I'm",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 563.0,
+"e": 563.54,
+"words": [
+[
+"in",
+false
+],
+[
+"your",
+false
+],
+[
+"situation?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 563.56,
+"e": 563.972,
+"words": [
+[
+"First",
+false
+],
+[
+"things",
+false
+],
+[
+"first",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 563.992,
+"e": 564.34,
+"words": [
+[
+"we",
+false
+],
+[
+"need",
+false
+],
+[
+"to",
+false
+],
+[
+"go",
+false
+],
+[
+"back",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 564.36,
+"e": 564.772,
+"words": [
+[
+"to",
+false
+],
+[
+"your",
+false
+],
+[
+"objective.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 564.792,
+"e": 565.412,
+"words": [
+[
+"What",
+false
+],
+[
+"is",
+false
+],
+[
+"your",
+false
+],
+[
+"goal?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 565.432,
+"e": 566.162,
+"words": [
+[
+"What",
+false
+],
+[
+"is",
+false
+],
+[
+"your",
+false
+],
+[
+"direction?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 566.339,
+"e": 567.172,
+"words": [
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+],
+[
+"truly",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 567.192,
+"e": 567.769,
+"words": [
+[
+"touched",
+false
+],
+[
+"my",
+false
+],
+[
+"heart.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 567.789,
+"e": 568.633,
+"words": [
+[
+"It's",
+false
+],
+[
+"in",
+false
+],
+[
+"my",
+false
+],
+[
+"top",
+false
+],
+[
+"3",
+false
+],
+[
+"new",
+false
+],
+[
+"launches",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 568.653,
+"e": 569.732,
+"words": [
+[
+"or",
+false
+],
+[
+"top",
+false
+],
+[
+"5",
+false
+],
+[
+"at",
+false
+],
+[
+"least,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 569.752,
+"e": 570.476,
+"words": [
+[
+"At",
+false
+],
+[
+"least",
+false
+],
+[
+"if",
+false
+],
+[
+"the",
+false
+],
+[
+"price",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 570.496,
+"e": 571.508,
+"words": [
+[
+"matches",
+false
+],
+[
+"my",
+false
+],
+[
+"price",
+false
+],
+[
+"matrix",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 571.528,
+"e": 571.924,
+"words": [
+[
+"which",
+false
+],
+[
+"I",
+false
+],
+[
+"think",
+false
+],
+[
+"it",
+false
+],
+[
+"will",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 571.944,
+"e": 572.388,
+"words": [
+[
+"because",
+false
+],
+[
+"I'm",
+false
+],
+[
+"a",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 572.408,
+"e": 572.884,
+"words": [
+[
+"specialist",
+false
+],
+[
+"here.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 572.904,
+"e": 573.444,
+"words": [
+[
+"Roughly",
+false
+],
+[
+"what",
+false
+],
+[
+"we",
+false
+],
+[
+"hear",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 573.464,
+"e": 573.7,
+"words": [
+[
+"on",
+false
+],
+[
+"the",
+false
+],
+[
+"ground",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 573.72,
+"e": 574.324,
+"words": [
+[
+"it's",
+false
+],
+[
+"roughly",
+false
+],
+[
+"gonna",
+false
+],
+[
+"be",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 574.344,
+"e": 575.028,
+"words": [
+[
+"about",
+false
+],
+[
+"that",
+false
+],
+[
+"pricing.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 575.048,
+"e": 575.46,
+"words": [
+[
+"So",
+false
+],
+[
+"target",
+false
+],
+[
+"preview",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 575.48,
+"e": 576.196,
+"words": [
+[
+"is",
+false
+],
+[
+"20th",
+false
+],
+[
+"February",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 576.216,
+"e": 576.756,
+"words": [
+[
+"which",
+false
+],
+[
+"is",
+false
+],
+[
+"around",
+false
+],
+[
+"the",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 576.776,
+"e": 577.428,
+"words": [
+[
+"Chinese",
+false
+],
+[
+"New",
+false
+],
+[
+"Year",
+false
+],
+[
+"period",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 577.448,
+"e": 577.908,
+"words": [
+[
+"so",
+false
+],
+[
+"I",
+false
+],
+[
+"don't",
+false
+],
+[
+"know",
+false
+],
+[
+"whether",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 577.928,
+"e": 578.596,
+"words": [
+[
+"the",
+false
+],
+[
+"developer",
+false
+],
+[
+"will",
+false
+],
+[
+"stick",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 578.616,
+"e": 579.492,
+"words": [
+[
+"to",
+false
+],
+[
+"that",
+false
+],
+[
+"or",
+false
+],
+[
+"move",
+false
+],
+[
+"it.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 579.512,
+"e": 580.02,
+"words": [
+[
+"Honestly,",
+false
+],
+[
+"I",
+false
+],
+[
+"don't",
+false
+],
+[
+"know",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 580.04,
+"e": 580.468,
+"words": [
+[
+"but",
+false
+],
+[
+"as",
+false
+],
+[
+"of",
+false
+],
+[
+"now",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 580.488,
+"e": 581.636,
+"words": [
+[
+"it's",
+false
+],
+[
+"20th",
+false
+],
+[
+"February.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 581.656,
+"e": 582.372,
+"words": [
+[
+"For",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 582.392,
+"e": 582.74,
+"words": [
+[
+"you",
+false
+],
+[
+"must",
+false
+],
+[
+"remember",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 582.76,
+"e": 584.034,
+"words": [
+[
+"in",
+false
+],
+[
+"terms",
+false
+],
+[
+"of",
+false
+],
+[
+"pricing",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 584.152,
+"e": 585.458,
+"words": [
+[
+"not",
+false
+],
+[
+"even",
+false
+],
+[
+"just",
+false
+],
+[
+"me",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 585.768,
+"e": 586.692,
+"words": [
+[
+"other",
+false
+],
+[
+"agents",
+false
+],
+[
+"also",
+false
+],
+[
+"rank",
+false
+],
+[
+"it",
+false
+],
+[
+"top",
+false
+],
+[
+"5",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 586.712,
+"e": 587.252,
+"words": [
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 587.272,
+"e": 587.62,
+"words": [
+[
+"But",
+false
+],
+[
+"the",
+false
+],
+[
+"thing",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 587.64,
+"e": 588.356,
+"words": [
+[
+"is",
+false
+],
+[
+"that",
+false
+],
+[
+"it's",
+false
+],
+[
+"coming",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 588.376,
+"e": 588.98,
+"words": [
+[
+"up",
+false
+],
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"first",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 589.0,
+"e": 590.036,
+"words": [
+[
+"two",
+false
+],
+[
+"months",
+false
+],
+[
+"of",
+false
+],
+[
+"2027",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 590.056,
+"e": 590.756,
+"words": [
+[
+"so",
+false
+],
+[
+"some",
+false
+],
+[
+"people",
+false
+],
+[
+"might",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 590.776,
+"e": 591.3,
+"words": [
+[
+"not",
+false
+],
+[
+"be",
+false
+],
+[
+"ready",
+false
+],
+[
+"yet.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 591.32,
+"e": 592.02,
+"words": [
+[
+"And",
+false
+],
+[
+"I",
+false
+],
+[
+"don't",
+false
+],
+[
+"know",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 592.04,
+"e": 592.28,
+"words": [
+[
+"why",
+false
+],
+[
+"it's",
+false
+],
+[
+"launching",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 592.3,
+"e": 592.868,
+"words": [
+[
+"at",
+false
+],
+[
+"this",
+false
+],
+[
+"timing.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 592.888,
+"e": 593.348,
+"words": [
+[
+"Because",
+false
+],
+[
+"honestly",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 593.368,
+"e": 594.004,
+"words": [
+[
+"the",
+false
+],
+[
+"last",
+false
+],
+[
+"time",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 594.024,
+"e": 594.5,
+"words": [
+[
+"a",
+false
+],
+[
+"good",
+false
+],
+[
+"new",
+false
+],
+[
+"launch",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 594.52,
+"e": 595.028,
+"words": [
+[
+"launched",
+false
+],
+[
+"this",
+false
+],
+[
+"early",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 595.048,
+"e": 596.098,
+"words": [
+[
+"I",
+false
+],
+[
+"think",
+false
+],
+[
+"was",
+false
+],
+[
+"like",
+false
+],
+[
+"2025",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 596.136,
+"e": 596.679,
+"words": [
+[
+"The",
+false
+],
+[
+"Orie",
+false
+],
+[
+"in",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 596.699,
+"e": 597.124,
+"words": [
+[
+"Toa",
+false
+],
+[
+"Payoh,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 597.144,
+"e": 597.892,
+"words": [
+[
+"And",
+false
+],
+[
+"the",
+false
+],
+[
+"problem",
+false
+],
+[
+"is",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 597.912,
+"e": 598.564,
+"words": [
+[
+"when",
+false
+],
+[
+"a",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 598.584,
+"e": 599.282,
+"words": [
+[
+"launches",
+false
+],
+[
+"this",
+false
+],
+[
+"early",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 599.368,
+"e": 599.876,
+"words": [
+[
+"usually",
+false
+],
+[
+"the",
+false
+],
+[
+"market",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 599.896,
+"e": 600.74,
+"words": [
+[
+"will",
+false
+],
+[
+"only",
+false
+],
+[
+"pick",
+false
+],
+[
+"up",
+false
+],
+[
+"after",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 600.76,
+"e": 601.124,
+"words": [
+[
+"Chinese",
+false
+],
+[
+"New",
+false
+],
+[
+"Year",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 601.144,
+"e": 602.42,
+"words": [
+[
+"like",
+false
+],
+[
+"March",
+false
+],
+[
+"or",
+false
+],
+[
+"May.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 602.44,
+"e": 603.172,
+"words": [
+[
+"It's",
+false
+],
+[
+"always",
+false
+],
+[
+"top-performing",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 603.192,
+"e": 603.412,
+"words": [
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 603.432,
+"e": 603.956,
+"words": [
+[
+"But",
+false
+],
+[
+"this",
+false
+],
+[
+"time",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 603.976,
+"e": 604.356,
+"words": [
+[
+"it's",
+false
+],
+[
+"very",
+false
+],
+[
+"early.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 604.376,
+"e": 605.412,
+"words": [
+[
+"So",
+false
+],
+[
+"my",
+false
+],
+[
+"suggestion",
+false
+],
+[
+"is",
+false
+],
+[
+"this:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 605.432,
+"e": 606.116,
+"words": [
+[
+"if",
+false
+],
+[
+"you're",
+false
+],
+[
+"really",
+false
+],
+[
+"serious",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 606.136,
+"e": 607.215,
+"words": [
+[
+"let's",
+false
+],
+[
+"jump",
+false
+],
+[
+"into",
+false
+],
+[
+"a",
+false
+],
+[
+"30",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 607.235,
+"e": 607.716,
+"words": [
+[
+"to",
+false
+],
+[
+"45-minute",
+false
+],
+[
+"Zoom",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 607.736,
+"e": 608.804,
+"words": [
+[
+"with",
+false
+],
+[
+"me",
+false
+],
+[
+"or",
+false
+],
+[
+"my",
+false
+],
+[
+"team.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 608.824,
+"e": 609.22,
+"words": [
+[
+"We",
+false
+],
+[
+"look",
+false
+],
+[
+"at",
+false
+],
+[
+"your",
+false
+],
+[
+"current",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 609.24,
+"e": 609.876,
+"words": [
+[
+"situation",
+false
+],
+[
+"first:",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 609.896,
+"e": 610.516,
+"words": [
+[
+"your",
+false
+],
+[
+"budget,",
+false
+],
+[
+"your",
+false
+],
+[
+"goals",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 610.536,
+"e": 610.788,
+"words": [
+[
+"your",
+false
+],
+[
+"timeline",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 610.808,
+"e": 611.348,
+"words": [
+[
+"your",
+false
+],
+[
+"compromises",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 611.368,
+"e": 611.876,
+"words": [
+[
+"what",
+false
+],
+[
+"you're",
+false
+],
+[
+"okay",
+false
+],
+[
+"with",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 611.896,
+"e": 612.34,
+"words": [
+[
+"what",
+false
+],
+[
+"you're",
+false
+],
+[
+"not",
+false
+],
+[
+"okay",
+false
+],
+[
+"with.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 612.36,
+"e": 612.916,
+"words": [
+[
+"And",
+false
+],
+[
+"I'll",
+false
+],
+[
+"share",
+false
+],
+[
+"with",
+false
+],
+[
+"you",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 612.936,
+"e": 613.62,
+"words": [
+[
+"not",
+false
+],
+[
+"just",
+false
+],
+[
+"Dorset",
+false
+],
+[
+"Gardens",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 613.64,
+"e": 614.404,
+"words": [
+[
+"but",
+false
+],
+[
+"all",
+false
+],
+[
+"the",
+false
+],
+[
+"options",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 614.424,
+"e": 614.9,
+"words": [
+[
+"in",
+false
+],
+[
+"the",
+false
+],
+[
+"market",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 614.92,
+"e": 616.146,
+"words": [
+[
+"that",
+false
+],
+[
+"fit",
+false
+],
+[
+"your",
+false
+],
+[
+"criteria",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 616.216,
+"e": 617.204,
+"words": [
+[
+"be",
+false
+],
+[
+"it",
+false
+],
+[
+"current",
+false
+],
+[
+"new",
+false
+],
+[
+"launches",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 617.224,
+"e": 618.132,
+"words": [
+[
+"upcoming",
+false
+],
+[
+"new",
+false
+],
+[
+"launches",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 618.152,
+"e": 618.804,
+"words": [
+[
+"resale",
+false
+],
+[
+"options.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 618.824,
+"e": 619.028,
+"words": [
+[
+"I'll",
+false
+],
+[
+"share",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 619.048,
+"e": 619.908,
+"words": [
+[
+"everything",
+false
+],
+[
+"with",
+false
+],
+[
+"you",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 619.928,
+"e": 620.516,
+"words": [
+[
+"then",
+false
+],
+[
+"you",
+false
+],
+[
+"make",
+false
+],
+[
+"your",
+false
+],
+[
+"own",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 620.536,
+"e": 621.172,
+"words": [
+[
+"decision",
+false
+],
+[
+"on",
+false
+],
+[
+"what",
+false
+],
+[
+"makes",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 621.192,
+"e": 621.764,
+"words": [
+[
+"sense",
+false
+],
+[
+"for",
+false
+],
+[
+"you.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 621.784,
+"e": 622.308,
+"words": [
+[
+"Ultimately,",
+false
+],
+[
+"I",
+false
+],
+[
+"feel",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 622.328,
+"e": 622.948,
+"words": [
+[
+"like",
+false
+],
+[
+"no",
+false
+],
+[
+"one",
+false
+],
+[
+"should",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 622.968,
+"e": 623.764,
+"words": [
+[
+"ever",
+false
+],
+[
+"buy",
+false
+],
+[
+"anything",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 623.784,
+"e": 624.372,
+"words": [
+[
+"just",
+false
+],
+[
+"because",
+false
+],
+[
+"they",
+false
+],
+[
+"feel",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 624.392,
+"e": 625.732,
+"words": [
+[
+"pressured",
+false
+],
+[
+"and",
+false
+],
+[
+"not",
+false
+],
+[
+"buy",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 625.752,
+"e": 626.5,
+"words": [
+[
+"anything",
+false
+],
+[
+"just",
+false
+],
+[
+"because",
+false
+],
+[
+"they",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 626.52,
+"e": 626.98,
+"words": [
+[
+"feel",
+false
+],
+[
+"like",
+false
+],
+[
+"some",
+false
+],
+[
+"random",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 627.0,
+"e": 627.892,
+"words": [
+[
+"person",
+false
+],
+[
+"on",
+false
+],
+[
+"YouTube",
+false
+],
+[
+"says",
+false
+],
+[
+"it's",
+false
+],
+[
+"good.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 627.912,
+"e": 628.452,
+"words": [
+[
+"It",
+false
+],
+[
+"shouldn't",
+false
+],
+[
+"be",
+false
+],
+[
+"like",
+false
+],
+[
+"that",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 628.472,
+"e": 629.268,
+"words": [
+[
+"and",
+false
+],
+[
+"it",
+false
+],
+[
+"should",
+false
+],
+[
+"be",
+false
+],
+[
+"customised",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 629.288,
+"e": 629.94,
+"words": [
+[
+"to",
+false
+],
+[
+"your",
+false
+],
+[
+"situation.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 629.96,
+"e": 630.58,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"feel",
+false
+],
+[
+"like",
+false
+],
+[
+"this",
+false
+],
+[
+"kind",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 630.6,
+"e": 631.428,
+"words": [
+[
+"of",
+false
+],
+[
+"agent",
+false
+],
+[
+"and",
+false
+],
+[
+"my",
+false
+],
+[
+"team",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 631.448,
+"e": 631.764,
+"words": [
+[
+"are",
+false
+],
+[
+"the",
+false
+],
+[
+"kind",
+false
+],
+[
+"of",
+false
+],
+[
+"people",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 631.784,
+"e": 632.628,
+"words": [
+[
+"you",
+false
+],
+[
+"want",
+false
+],
+[
+"to",
+false
+],
+[
+"work",
+false
+],
+[
+"with",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 632.648,
+"e": 633.876,
+"words": [
+[
+"then",
+false
+],
+[
+"you",
+false
+],
+[
+"can",
+false
+],
+[
+"contact",
+false
+],
+[
+"me,",
+false
+],
+[
+"right?",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 633.896,
+"e": 634.356,
+"words": [
+[
+"Because",
+false
+],
+[
+"generally",
+false
+],
+[
+"I'm",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 634.376,
+"e": 635.316,
+"words": [
+[
+"a",
+false
+],
+[
+"very",
+false
+],
+[
+"transparent",
+false
+],
+[
+"person.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 635.336,
+"e": 635.668,
+"words": [
+[
+"If",
+false
+],
+[
+"this",
+false
+],
+[
+"project",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 635.688,
+"e": 636.212,
+"words": [
+[
+"is",
+false
+],
+[
+"not",
+false
+],
+[
+"good",
+false
+],
+[
+"for",
+false
+],
+[
+"you",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 636.232,
+"e": 636.58,
+"words": [
+[
+"I'll",
+false
+],
+[
+"tell",
+false
+],
+[
+"you",
+false
+],
+[
+"straight",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 636.6,
+"e": 637.268,
+"words": [
+[
+"away",
+false
+],
+[
+"it's",
+false
+],
+[
+"not",
+false
+],
+[
+"good",
+false
+],
+[
+"for",
+false
+],
+[
+"you.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 637.288,
+"e": 637.844,
+"words": [
+[
+"I'll",
+false
+],
+[
+"inform",
+false
+],
+[
+"you",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 637.864,
+"e": 638.468,
+"words": [
+[
+"and",
+false
+],
+[
+"I'll",
+false
+],
+[
+"try",
+false
+],
+[
+"to",
+false
+],
+[
+"find",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 638.488,
+"e": 639.458,
+"words": [
+[
+"you",
+false
+],
+[
+"the",
+false
+],
+[
+"best",
+false
+],
+[
+"product",
+false
+],
+[
+"for",
+false
+],
+[
+"you.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 639.624,
+"e": 640.692,
+"words": [
+[
+"So",
+false
+],
+[
+"if",
+false
+],
+[
+"you",
+false
+],
+[
+"like",
+false
+],
+[
+"this",
+false
+],
+[
+"kind",
+false
+],
+[
+"of",
+false
+],
+[
+"style",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 640.712,
+"e": 641.14,
+"words": [
+[
+"reach",
+false
+],
+[
+"out",
+false
+],
+[
+"to",
+false
+],
+[
+"me.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 641.16,
+"e": 641.972,
+"words": [
+[
+"Let's",
+false
+],
+[
+"get",
+false
+],
+[
+"on",
+false
+],
+[
+"a",
+false
+],
+[
+"Zoom",
+false
+],
+[
+"also.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 641.992,
+"e": 642.708,
+"words": [
+[
+"So",
+false
+],
+[
+"that's",
+false
+],
+[
+"pretty",
+false
+],
+[
+"much",
+false
+],
+[
+"it.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 642.728,
+"e": 644.132,
+"words": [
+[
+"My",
+false
+],
+[
+"name",
+false
+],
+[
+"is",
+false
+],
+[
+"Surya",
+false
+],
+[
+"from",
+false
+],
+[
+"JxS",
+false
+],
+[
+"Realty.",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 644.152,
+"e": 644.708,
+"words": [
+[
+"Thank",
+false
+],
+[
+"you",
+false
+],
+[
+"so",
+false
+],
+[
+"much",
+false
+],
+[
+"for",
+false
+],
+[
+"watching",
+false
+]
+],
+"style": "std"
+},
+{
+"s": 644.728,
+"e": 645.67,
+"words": [
+[
+"and",
+false
+],
+[
+"see",
+false
+],
+[
+"you",
+false
+],
+[
+"in",
+false
+],
+[
+"my",
+false
+],
+[
+"next",
+false
+],
+[
+"video.",
+false
+]
+],
+"style": "std"
+}
+]
