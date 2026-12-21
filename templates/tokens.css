@@ -1,0 +1,16 @@
+/* JxS tokens — sinkron dengan ../style-tokens.json (nilai Standar disetujui) */
+@font-face{font-family:Poppins;font-weight:300;src:url(fonts/Poppins-300.ttf)}
+@font-face{font-family:Poppins;font-weight:400;src:url(fonts/Poppins-400.ttf)}
+@font-face{font-family:Poppins;font-weight:600;src:url(fonts/Poppins-600.ttf)}
+@font-face{font-family:Poppins;font-weight:700;src:url(fonts/Poppins-700.ttf)}
+@font-face{font-family:Poppins;font-weight:800;src:url(fonts/Poppins-800.ttf)}
+:root{--navy:#1B263A;--navy-brand:#0F203C;--gold:#C09A2B;--bg:#ECF0F3;--hl:#FBE34B;--green:#2E9E5B;--red:#D93B3B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;background:transparent;font-family:Poppins,sans-serif;color:var(--navy);overflow:hidden}
+.abs{position:absolute}
+.eyebrow{font-weight:700;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.title{font-weight:700;font-size:58px;line-height:1.1;color:var(--navy)}
+.title em,.gold{font-style:normal;color:var(--gold)}
+.card{background:#fff;border-radius:16px;box-shadow:0 8px 28px rgba(15,32,60,.18)}
+.circle{width:600px;height:600px;border-radius:50%;border:9px solid #fff;box-shadow:0 12px 34px rgba(15,32,60,.25);left:1300px;top:255px}
+.shadowtxt{text-shadow:0 2px 10px rgba(0,0,0,.45)}

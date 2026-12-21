@@ -1,0 +1,20 @@
+{
+  "_note": "Nilai terukur dari video referensi 033-036 (1920x1080). 'standard' = keputusan baku yang perlu persetujuan; lihat STYLE_GUIDE.md.",
+  "technical": { "width": 1920, "height": 1080, "fps": 25, "audio": "AAC 48kHz stereo", "loudness_lufs": -16, "true_peak_dbfs": -1 },
+  "colors": {
+    "navy_text": "#1B263A",
+    "navy_brand_card": "#0F203C",
+    "gold": "#C09A2B",
+    "slide_bg": "#ECF0F3",
+    "highlighter_yellow": "#FBE34B",
+    "white": "#FFFFFF",
+    "ok_green": "green (not sampled)",
+    "alert_red": "red (not sampled)"
+  },
+  "fonts": { "primary": "Poppins-like geometric sans (name unconfirmed)", "quote_serif": "serif, article excerpts only", "accent_italic": "italic serif gold, key words over footage" },
+  "surya_circle": { "center_px": [1600, 555], "diameter_px": 600, "border_px": 9, "border_color": "#FFFFFF", "status": "APPROVED standard (035: 610px @ 1590,560; 034: 525px @ 1630,545)" },
+  "caption": { "size_px": 44, "baseline_y_px": 1004, "align": "center", "lines": 1, "color": "#FFFFFF", "status": "APPROVED standard (035: ~44px; 034: ~35px)" },
+  "slide": { "title_margin_left_px": 80, "title_size_px": 58, "eyebrow_size_px": 22, "gold_diagonal_lines": "top-right" },
+  "overlay_card": { "x_range_px": [1145, 1815], "y_range_px": [170, 490], "top_bar": "gold", "radius": "rounded" },
+  "logo": { "mid_card_seconds": 3, "end_card_seconds": 6.5, "end_card": "JXS monogram + REALTY, centered, ~345px wide", "bg": "#0F203C", "files": "assets/logo/", "sound": "assets/logo/JxS Logo Sound.wav (2.37s, same file in all 4 videos, starts with card)" }
+}
