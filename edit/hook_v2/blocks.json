@@ -1,0 +1,83 @@
+{
+ "X0": 1460,
+ "Y0": 80,
+ "W": 364,
+ "blocks": {
+  "B1": [
+   [
+    "ctx",
+    "If you're looking at"
+   ],
+   [
+    "big",
+    "DORSET"
+   ],
+   [
+    "big",
+    "GARDENS"
+   ],
+   [
+    "eye",
+    "FARRER PARK \u00b7 D8"
+   ]
+  ],
+  "B2": [
+   [
+    "ctx",
+    "You probably have"
+   ],
+   [
+    "num",
+    "3"
+   ],
+   [
+    "big2",
+    "OBJECTIONS"
+   ],
+   [
+    "ctx",
+    "in your mind right now."
+   ]
+  ],
+  "B3": [
+   [
+    "eye",
+    "OBJECTION 01"
+   ],
+   [
+    "ctx",
+    "So expensive\u2026"
+   ],
+   [
+    "big",
+    "WHO WILL"
+   ],
+   [
+    "big",
+    "<g>BUY</g> FROM"
+   ],
+   [
+    "big",
+    "ME?"
+   ]
+  ],
+  "B5": [
+   [
+    "eye",
+    "OBJECTION 03"
+   ],
+   [
+    "ctx",
+    "Farrer Park\u2026"
+   ],
+   [
+    "big",
+    "IF YOU KNOW,"
+   ],
+   [
+    "big",
+    "<g>YOU KNOW.</g>"
+   ]
+  ]
+ }
+}

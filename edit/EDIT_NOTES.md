@@ -37,3 +37,42 @@ Sumber: `Video 038.MP4` (18:31, 1080p25 HEVC) · Script v15 (editor) · aset Edi
 ## Cara render ulang
 `edit/scripts/`: `transcribe.py` (Whisper small.en) → `edl.py` (potongan) → render base cut (select filter) → `gfx.py` + `render.js` + `steps.py` (overlay PNG) → `spec.py` (cue per kata) → `audio.py` (mix) → `compose.py` + `run.py full out.mp4 18 medium`.
 Overlay PNG ada di `edit/overlays/`; kontak QA di `edit/qa_contact_*.jpg`.
+
+---
+
+# v2 — Opening hook baru (0:00–0:36)
+
+## Analisis hook video referensi (folder Drive "hook refs")
+| Ref | Teknik yang terlihat |
+|---|---|
+| r0 | Kata kunci besar ditaruh di belakang subjek; label tempat mengapit kepala; transisi blur; kartu agenda |
+| r1 (JxS sendiri) | Gradien gelap di satu sisi + baris konteks kecil putih + baris besar bertumpuk dengan kata emas ("who is going to buy from me"); angka besar + baris konteks |
+| r2 | Background digelapkan agar teks terbaca; satu kata aksen; transisi blur ke kartu chart |
+| r3 | Judul dipecah mengapit kepala; kartu diagram yang dibangun bertahap |
+| r4 / r5 | Teks muncul **per kata sinkron dengan ucapan**, dua tingkat (kecil + besar), satu kata warna aksen |
+| r6 | Baris konteks kecil + kata kunci besar, reveal per kata dengan blur; footage mengecil jadi kartu |
+| r7 | Ikon/baris dengan pop satu per satu; struktur "all you need to know are / 6 POWER WORDS" |
+
+**Pola yang paling efektif:** (1) reveal per kata sinkron suara, (2) hierarki dua tingkat: konteks kecil → kata kunci besar, (3) satu kata aksen berwarna, (4) area teks digelapkan agar kontras, (5) ganti beat tiap 1–3 s, (6) transisi blur/scale, (7) daftar agenda yang muncul satu per satu.
+
+## Yang diterapkan (tetap dalam brand JxS)
+- **Font hanya Poppins** (400/600/700/800). **Warna hanya** putih, navy #1B263A/#0F203C, emas #C09A2B (#CE9F29 di atas footage untuk kontras). Tidak ada font/warna baru.
+- **Satu titik anchor untuk semua teks:** kolom kanan-atas x 1460–1824 (batas kanan = title-safe 1824), atas y 80. Garis aksen emas 5 px di x 1436 tumbuh mengikuti teks yang sudah muncul.
+- **Beat (per kata, sinkron ucapan):**
+  - 0.0 "If you're looking at" → **DORSET GARDENS** → eyebrow emas FARRER PARK · D8
+  - 2.8 "You probably have" → **3** (emas, pop) **OBJECTIONS** → "in your mind right now."
+  - 6.0 OBJECTION 01 · "So expensive…" → **WHO WILL / BUY (emas) FROM / ME?**
+  - 9.2 Aset #2 masuk dengan scale+fade, lingkaran face-cam pop-in; judul slide "OBJECTION 02 / Why not **City Square** Residences?" + garis bawah emas tepat saat Surya mengucapkan "City Square"
+  - 15.8 OBJECTION 03 · "Farrer Park…" → **IF YOU KNOW, / YOU KNOW.** (emas)
+  - 21.6–32.9 tanpa teks, punch-in zoom 1.12× bergantian di titik jump cut
+  - 32.9 Kartu putih JxS "IN THIS VIDEO / 3 OBJECTIONS" dengan baris 01/02/03 muncul bersamaan dengan pop SFX yang sudah ada
+- **Animasi:** tiap kata fade + naik 18 px + blur 12→0 (0.28 s, ease-out); keluar fade + naik 12 px + blur (0.2 s). Tanpa efek lain.
+- **Gradien navy** di sisi kanan (maks 58%) **dipotong mengikuti siluet Surya** (segmentasi MediaPipe per frame), jadi tidak pernah menutupi kepala/badan/tangan.
+- Zoom dimatikan saat ada teks, agar posisi teks tetap sesuai perhitungan jarak.
+
+## QA posisi (otomatis, per frame)
+Jarak minimum antara kotak teks dan mask tubuh Surya (termasuk tangan yang blur karena gerak), 451 frame berteks:
+- **Minimum 49 px** hanya 2 frame (8.12–8.16 s, tangan diangkat sekilas saat "who will buy"), **persentil-5 = 246 px**. Tidak ada teks yang menyentuh Surya.
+- Kartu "In this video": ≥ 99 px.
+
+File: `edit/hook_v2/` (`hook.py` renderer, `qa.py` cek jarak, `render_blocks.js`/`card.js` teks Poppins, `seg.py` segmentasi). Audio tidak berubah dari v1.

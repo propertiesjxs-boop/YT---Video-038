@@ -2,6 +2,10 @@ import sys, os
 sys.path.insert(0,'/home/user/work/build')
 import spec
 from tl import out, TOTAL
+HOOK_END=36.08  # v2: opening hook is pre-rendered by hook/hook.py
+spec.ov=[o for o in spec.ov if out(o[0])>=HOOK_END-1e-3]
+spec.full=[w for w in spec.full if out(w['start'])>=HOOK_END-1e-3]
+spec.zoom=[z for z in spec.zoom if out(z[0])>=HOOK_END-1e-3]
 P='/home/user/work/gfx/png/'
 LOGO='/home/user/yt---video-037/assets/logo/'
 args=['-i','/home/user/work/build/base_cut.mp4']
@@ -58,6 +62,9 @@ for s0,e0,p,anim in spec.ov:
     f.append(f'[{n}:v]{fl},setpts=PTS-STARTPTS+{s:.3f}/TB[i{n}]')
     y=f'if(lt(t,{s+0.3:.3f}),28*pow(1-(t-{s:.3f})/0.3,2),0)' if anim=='slide' else '0'
     ov(f'i{n}','0',y)
+# v2 hook (0..36.08) over everything
+args.extend(['-i','/home/user/work/hook/hook.mp4']); hk=nin; nin+=1
+f.append(f'[{hk}:v]format=yuv420p,setpts=PTS-STARTPTS[hk]'); ov('hk')
 # end screen: logo card (5.0s) xfade into still -> 10 s
 args.extend(['-i',LOGO+'JxS_Logo_Card_End_6.5s.mp4']); ec=nin; nin+=1
 st=img(LOGO+'JxS_Logo_Still_1920x1080.png',5.4)
